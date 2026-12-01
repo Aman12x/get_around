@@ -839,12 +839,12 @@
         "asOf": "2023"
       },
       {
-        "q": "In 2021, which golfer became the first Japanese man to win the Masters?",
-        "choices": ["Ryo Ishikawa", "Hideki Matsuyama", "Isao Aoki", "Jumbo Ozaki"],
-        "answer": 1,
-        "fact": "After Matsuyama's win, his caddie Shota Hayafuji replaced the flag on the 18th green and bowed to the course, a gesture admired worldwide.",
+        "q": "In November 2026, the main hall of which castle on Okinawa reopened to the public, seven years after a devastating fire?",
+        "choices": ["Shuri Castle", "Nakijin Castle", "Nagoya Castle", "Himeji Castle"],
+        "answer": 0,
+        "fact": "The fire broke out on 31 October 2019. The castle, a UNESCO World Heritage site, was the royal seat of the Ryukyu Kingdom.",
         "difficulty": 2,
-        "asOf": "2021"
+        "asOf": "2026"
       },
       {
         "q": "In August 2023 Japan began releasing treated water into the sea from which nuclear power plant?",
@@ -921,12 +921,12 @@
         "asOf": "2025"
       },
       {
-        "q": "Japan's population has fallen every year since peaking in 2008. Roughly what was it in 2024?",
-        "choices": ["95 million", "124 million", "150 million", "180 million"],
+        "q": "Japan's 2025 census, released in 2026, put the country's total population at roughly how many?",
+        "choices": ["118 million", "123 million", "126 million", "130 million"],
         "answer": 1,
-        "fact": "The number of Japanese nationals fell by a record of roughly 900,000 in 2024, while the number of foreign residents rose to a record high.",
+        "fact": "The October 2025 census counted 122,972,528 people, a record five-year drop of about 3.17 million (2.5%) from 2020, while foreign residents rose to a record 3.84 million.",
         "difficulty": 1,
-        "asOf": "2024"
+        "asOf": "2026"
       },
       {
         "q": "Births to Japanese nationals fell to roughly how many in 2025, a record low for the tenth year in a row?",
@@ -1041,12 +1041,12 @@
         "asOf": "2023"
       },
       {
-        "q": "From January 2022, Japan's government paid subsidies to wholesalers to hold down the retail price of what?",
-        "choices": ["Rice", "Petrol", "Sake", "Train tickets"],
-        "answer": 1,
-        "fact": "The subsidy started at 5 yen a litre and was extended repeatedly as oil prices and the weak yen bit; subsidies on electricity and gas bills followed in 2023.",
+        "q": "At the end of 2025, the number of foreign residents in Japan passed which milestone for the first time?",
+        "choices": ["3 million", "3.5 million", "4 million", "5 million"],
+        "answer": 2,
+        "fact": "The Immigration Services Agency counted 4,125,395 foreign residents, up 9.5% in a year. Chinese residents were the largest group, followed by Vietnamese and South Koreans.",
         "difficulty": 2,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "In 2023, the average price of a new flat in Tokyo's 23 wards exceeded what milestone for the first time?",

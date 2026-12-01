@@ -759,12 +759,12 @@
         "asOf": "2023"
       },
       {
-        "q": "Which city hosted the Asian Games held in 2023, postponed from 2022?",
-        "choices": ["Guangzhou", "Chengdu", "Nanjing", "Hangzhou"],
-        "answer": 3,
-        "fact": "Hangzhou is famed for West Lake, a UNESCO World Heritage Site whose misty scenery has inspired Chinese poets and painters for centuries.",
+        "q": "In November 2026, an astronaut from which country flew aboard China's Shenzhou-24 as the first foreigner to visit the Tiangong space station?",
+        "choices": ["Russia", "Pakistan", "France", "Brazil"],
+        "answer": 1,
+        "fact": "The astronaut joined the Shenzhou-24 crew as a payload specialist under a cooperation agreement between China and Pakistan; the crew lifted off from Jiuquan in late November 2026.",
         "difficulty": 2,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "Which Chinese-built narrow-body airliner made its first commercial passenger flight in May 2023?",
@@ -1081,12 +1081,12 @@
         "asOf": "2024"
       },
       {
-        "q": "In 2023, Shanghai, which has China's highest minimum wage, raised its monthly minimum to how much?",
-        "choices": ["1,500 yuan", "2,690 yuan", "4,200 yuan", "6,000 yuan"],
+        "q": "According to official figures, by roughly what rate did China's economy grow in 2025 as a whole?",
+        "choices": ["4.2%", "5.0%", "5.8%", "6.3%"],
         "answer": 1,
-        "fact": "Minimum wages are set by each province or city rather than nationally; Shanghai's rose by 100 yuan in July 2023, and Beijing's stood at 2,420 yuan.",
+        "fact": "The 5.0% result met the government's 'around 5%' target, and GDP topped 140 trillion yuan for the first time, but growth slowed through the year, from 5.4% in Q1 to 4.5% in Q4.",
         "difficulty": 3,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "According to official figures, China's economy grew by roughly what rate year on year in the third quarter of 2026?",

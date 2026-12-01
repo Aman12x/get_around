@@ -1065,12 +1065,12 @@
         "asOf": "2025"
       },
       {
-        "q": "Mexico's refugee agency COMAR received a record number of asylum applications in 2023: roughly how many?",
-        "choices": ["40,000", "90,000", "140,000", "240,000"],
-        "answer": 2,
-        "fact": "Haitians and Hondurans filed the most of the 140,982 applications, many of them lodged in Tapachula, Chiapas, near the Guatemalan border.",
+        "q": "In November 2026, Banxico surprised markets by cutting its benchmark interest rate by 25 basis points to what level?",
+        "choices": ["6.00%", "6.50%", "6.75%", "6.25%"],
+        "answer": 3,
+        "fact": "The cut passed by a 3-2 vote, with Galia Borja and Jonathan Heath preferring to hold at 6.50%. Banxico said it expects to keep the rate at the new level for a prolonged period.",
         "difficulty": 3,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "INEGI registered roughly how many births in Mexico in 2023?",

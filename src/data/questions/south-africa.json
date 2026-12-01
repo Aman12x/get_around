@@ -711,12 +711,12 @@
     ],
     "current-affairs": [
       {
-        "q": "Which team did South Africa beat in the final of the 2019 Rugby World Cup?",
-        "choices": ["New Zealand", "Wales", "England", "France"],
-        "answer": 2,
-        "fact": "The Springboks won 32-12 in Yokohama, Japan, to claim their third world title.",
+        "q": "In which US city did the Springboks beat New Zealand 43-28 in September 2026 to win the Greatest Rivalry series 3-1?",
+        "choices": ["Baltimore", "Chicago", "Atlanta", "Boston"],
+        "answer": 0,
+        "fact": "The four-Test series began in South Africa and ended in the United States, with the Springboks clinching it with the win at the Maryland venue.",
         "difficulty": 1,
-        "asOf": "2019"
+        "asOf": "2026"
       },
       {
         "q": "Which team did South Africa beat 12-11 in the final of the 2023 Rugby World Cup in Paris?",
@@ -823,12 +823,12 @@
         "asOf": "2023"
       },
       {
-        "q": "Damon Galgut won the 2021 Booker Prize for which novel?",
-        "choices": ["The Promise", "The Good Doctor", "In a Strange Room", "Arctic Summer"],
-        "answer": 0,
-        "fact": "Galgut had been shortlisted twice before; the novel follows a white Pretoria family across four funerals.",
+        "q": "Which party finished first nationally in South Africa's local government elections of November 2026?",
+        "choices": ["Democratic Alliance", "African National Congress", "uMkhonto weSizwe Party", "Economic Freedom Fighters"],
+        "answer": 1,
+        "fact": "The ANC won about 30.76%, its lowest share in any national contest since 1994. The DA came second with roughly 24.7%, and turnout rose to about 52%.",
         "difficulty": 2,
-        "asOf": "2021"
+        "asOf": "2026"
       },
       {
         "q": "Which South African singer won the first-ever Grammy for Best African Music Performance, in February 2024?",
@@ -953,12 +953,12 @@
         "asOf": "2022"
       },
       {
-        "q": "In what year did South Africa introduce a national minimum wage for the first time?",
-        "choices": ["2015", "2017", "2021", "2019"],
-        "answer": 3,
-        "fact": "The wage started at R20 an hour on 1 January 2019 and has been raised each year since, passing R28 an hour in 2025.",
+        "q": "South Africa's annual consumer inflation in October 2026 hit about what rate, its highest since May 2024?",
+        "choices": ["3.8%", "4.5%", "5.2%", "6.4%"],
+        "answer": 2,
+        "fact": "Stats SA said fuel was the main driver: annual fuel inflation reached 42.9%, the highest since August 2022, while food inflation was only 1.4%.",
         "difficulty": 1,
-        "asOf": "2019"
+        "asOf": "2026"
       },
       {
         "q": "From late March 2024, Eskom suspended load shedding for a run of more than how many consecutive days?",
@@ -970,9 +970,9 @@
       },
       {
         "q": "South Africa's annual consumer price inflation in September 2026 was about what?",
-        "choices": ["2.5%", "3.5%", "4.5%", "6.5%"],
-        "answer": 2,
-        "fact": "Stats SA reported 4.5%, up from 4.4% in August; inflation had peaked at 5% in June 2026, still above the Reserve Bank's 3% target.",
+        "choices": ["3.5%", "4.5%", "5.5%", "6.5%"],
+        "answer": 1,
+        "fact": "Stats SA reported 4.5% for September 2026, still above the Reserve Bank's new 3% target; a jump in fuel prices then pushed the rate to 5.2% in October.",
         "difficulty": 1,
         "asOf": "2026"
       },
@@ -1001,12 +1001,12 @@
         "asOf": "2026"
       },
       {
-        "q": "In 2023 the rand fell to a record low of roughly how many rand to the US dollar?",
-        "choices": ["9", "19", "14", "29"],
-        "answer": 1,
-        "fact": "The currency slid past R19 in May and June 2023 amid record load shedding and a diplomatic row with the United States.",
+        "q": "At its November 2026 meeting, what did the South African Reserve Bank do with its repo rate?",
+        "choices": ["Raised it to 7.50%", "Cut it to 7.00%", "Raised it to 8.00%", "Held it at 7.25%"],
+        "answer": 3,
+        "fact": "The MPC split 4-3 on 19 November, with three members wanting a 25-basis-point hike; it judged policy already restrictive after the May and September hikes. Prime stayed at 10.75%.",
         "difficulty": 2,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "In February 2023 South Africa was placed on the 'grey list' of which international body?",

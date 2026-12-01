@@ -895,12 +895,12 @@
         "asOf": "2026"
       },
       {
-        "q": "In which year did the Grand Ethiopian Renaissance Dam first generate electricity?",
-        "choices": ["2019", "2020", "2022", "2024"],
-        "answer": 2,
-        "fact": "The first turbine was switched on in February 2022, more than a decade after construction began in 2011.",
+        "q": "Which Ethiopian won the men's race at the Berlin Marathon on 27 September 2026, running a personal best of 2:02:50?",
+        "choices": ["Guye Adola", "Tamirat Tola", "Kenenisa Bekele", "Birhanu Legese"],
+        "answer": 0,
+        "fact": "The 35-year-old broke clear after 25 km and beat Gemechu Dida by 29 seconds. Tigst Assefa won the women's race in a Berlin course record of 2:11:04, a third Berlin title for her.",
         "difficulty": 3,
-        "asOf": "2022"
+        "asOf": "2026"
       },
       {
         "q": "In June 2023, Lamecha Girma set a world record in which event at a meeting in Paris?",

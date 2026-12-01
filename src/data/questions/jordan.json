@@ -1017,12 +1017,12 @@
         "asOf": "2022"
       },
       {
-        "q": "In March 2020 Jordan activated which 1992 law to impose one of the world's strictest COVID-19 lockdowns?",
-        "choices": ["The Emergency Law", "The Public Order Law", "The Martial Law", "The Defence Law"],
-        "answer": 3,
-        "fact": "Defence orders governed curfews, business closures and even temporary pay cuts; the lockdown began with sirens and a total curfew.",
+        "q": "According to Jordan's Department of Statistics, by roughly how much did the economy's real GDP grow year on year in the final quarter of 2025?",
+        "choices": ["0.5%", "3%", "6%", "9%"],
+        "answer": 1,
+        "fact": "That beat the 2.6% growth of Q4 2024. In late 2025 the department also widened its national accounts methodology, expanding sector coverage from 14 to 20 sectors.",
         "difficulty": 2,
-        "asOf": "2020"
+        "asOf": "2026"
       },
       {
         "q": "In December 2022 lorry drivers in southern Jordan went on strike over the price of what?",

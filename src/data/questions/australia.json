@@ -887,12 +887,12 @@
         "asOf": "2023"
       },
       {
-        "q": "In May 2020, mining company Rio Tinto destroyed ancient Aboriginal rock shelters at which site in the Pilbara?",
-        "choices": ["Kakadu", "Murujuga", "Juukan Gorge", "Lake Mungo"],
+        "q": "Which Australian fast bowler took 6-24 on his ODI debut against England in Perth in November 2026?",
+        "choices": ["Lance Morris", "Xavier Bartlett", "Mahli Beardman", "Jhye Richardson"],
         "answer": 2,
-        "fact": "The shelters held evidence of human occupation going back about 46,000 years; the outcry led to the chief executive's resignation.",
+        "fact": "He took 6-24 in 7.4 overs as England were bowled out for 131 at Optus Stadium, the best figures by an Australian on ODI debut. Australia won by seven wickets.",
         "difficulty": 3,
-        "asOf": "2020"
+        "asOf": "2026"
       },
       {
         "q": "Under AUKUS plans announced in March 2023, Australia is to buy which class of US nuclear-powered submarine?",
@@ -929,10 +929,10 @@
         "asOf": "2023"
       },
       {
-        "q": "At the end of September 2026, the Reserve Bank of Australia lifted its cash rate target to what level?",
-        "choices": ["4.35%", "4.60%", "3.85%", "5.10%"],
+        "q": "On Melbourne Cup Day, 3 November 2026, the Reserve Bank of Australia lifted its cash rate target to what level?",
+        "choices": ["4.60%", "4.85%", "5.10%", "4.35%"],
         "answer": 1,
-        "fact": "It was the fourth quarter-point rise of 2026, after three cuts in 2025 had taken the rate down to 3.60%; the hikes began in February 2026.",
+        "fact": "It was the fifth quarter-point rise of 2026 and took the rate to its highest since 2008. The Monetary Policy Board split 6-3, with three members preferring to hold at 4.60%.",
         "difficulty": 1,
         "asOf": "2026"
       },

@@ -1538,17 +1538,17 @@
     ],
     "society": [
       {
-        "q": "In February 2020, Egypt's population officially passed which milestone?",
+        "q": "In September 2026, CAPMAS's population clock put Egypt's domestic population at roughly how many people?",
         "choices": [
-          "100 million",
-          "60 million",
-          "80 million",
-          "150 million"
+          "99 million",
+          "104 million",
+          "109.5 million",
+          "115 million"
         ],
-        "answer": 0,
-        "fact": "The statistics agency CAPMAS marked the moment on a live population counter in Cairo; Egypt is the most populous Arab country.",
+        "answer": 2,
+        "fact": "Egypt's statistics agency counted an extra million people in about 262 days. Its 2026 report also put the elderly population at about 10.2 million, or 9.3% of the total.",
         "difficulty": 1,
-        "asOf": "2020"
+        "asOf": "2026"
       },
       {
         "q": "After Egypt let its currency float in March 2024, roughly how many Egyptian pounds bought one US dollar?",
