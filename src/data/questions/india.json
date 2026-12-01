@@ -1289,17 +1289,17 @@
         "asOf": "2026"
       },
       {
-        "q": "Which team did India defeat in the final of the 2024 ICC Men's T20 World Cup?",
+        "q": "Which team did India beat in the final of the SAFF Championship football tournament in Dhaka in November 2026?",
         "choices": [
-          "Australia",
-          "England",
+          "Bangladesh",
           "Pakistan",
-          "South Africa"
+          "Nepal",
+          "Maldives"
         ],
-        "answer": 3,
-        "fact": "The final was played in Barbados; it was India's second T20 World Cup title after winning the first tournament in 2007.",
+        "answer": 1,
+        "fact": "India won 2-1 with goals from Suhail Ahmad Bhat and Sandip Mandi, taking a record 10th SAFF Championship title and a third in a row.",
         "difficulty": 2,
-        "asOf": "2024"
+        "asOf": "2026"
       },
       {
         "q": "Which Indian player became the youngest undisputed World Chess Champion in December 2024?",
@@ -1523,17 +1523,17 @@
         "asOf": "2025"
       },
       {
-        "q": "In 2023, India's \"Operation Kaveri\" evacuated its citizens from which country?",
+        "q": "Which team did India beat in the final of the first-ever men's Commonwealth Kabaddi Championship, held in Ahmedabad in 2026?",
         "choices": [
-          "Ukraine",
-          "Sudan",
-          "Afghanistan",
-          "Yemen"
+          "Kenya",
+          "Bangladesh",
+          "Sri Lanka",
+          "Uganda"
         ],
-        "answer": 1,
-        "fact": "Indian Navy ships and Air Force planes ferried evacuees from Port Sudan to Jeddah in Saudi Arabia.",
+        "answer": 2,
+        "fact": "India won 54-20 to complete a grand double, as the Indian women also won the inaugural women's title by beating Uganda 35-15.",
         "difficulty": 3,
-        "asOf": "2023"
+        "asOf": "2026"
       }
     ],
     "society": [

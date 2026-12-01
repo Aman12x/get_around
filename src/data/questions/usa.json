@@ -921,12 +921,12 @@
         "asOf": "2023"
       },
       {
-        "q": "The third round of US pandemic 'stimulus checks', paid in 2021, was worth up to how much per person?",
-        "choices": ["$600", "$1,200", "$1,400", "$2,000"],
-        "answer": 2,
-        "fact": "It was part of the $1.9 trillion American Rescue Plan; the first round in 2020 paid up to $1,200 and the second up to $600.",
+        "q": "Because of the 2025 federal government shutdown, the Bureau of Labor Statistics did not collect consumer price data for which month?",
+        "choices": ["September 2025", "October 2025", "November 2025", "December 2025"],
+        "answer": 1,
+        "fact": "The gap means BLS cannot publish 12-month percent changes for October 2026 for most price indexes, since the October 2025 comparison figures do not exist.",
         "difficulty": 1,
-        "asOf": "2021"
+        "asOf": "2026"
       },
       {
         "q": "What has the US federal minimum wage been since 2009, unchanged through 2025?",
@@ -1009,12 +1009,12 @@
         "asOf": "2026"
       },
       {
-        "q": "The US total fertility rate fell to a record low in 2023 of roughly how many births per woman?",
-        "choices": ["1.1", "2.1", "2.6", "1.6"],
-        "answer": 3,
-        "fact": "About 3.6 million babies were born in 2023, the fewest since 1979; the rate has been below the 2.1 'replacement' level since 2007.",
+        "q": "HUD's 2025 homelessness report, released in May 2026, counted roughly how many people homeless on a single night in January 2025?",
+        "choices": ["About 560,000", "About 650,000", "About 746,000", "About 830,000"],
+        "answer": 2,
+        "fact": "It was the first year-on-year fall since 2016, down about 3% from 2024's record; the report was delayed by the autumn 2025 government shutdown.",
         "difficulty": 2,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "The January 2024 federal count found roughly how many people experiencing homelessness in the US on a single night, a record?",

@@ -1341,17 +1341,17 @@
         "asOf": "2023"
       },
       {
-        "q": "Which two Italian locations were chosen in June 2019 to host the 2026 Winter Olympics?",
+        "q": "How many medals did host nation Italy win at the Milan-Cortina 2026 Winter Olympics, its best-ever Winter Games haul?",
         "choices": [
-          "Milan and Cortina d'Ampezzo",
-          "Turin and Sestriere",
-          "Rome and Bolzano",
-          "Venice and Trento"
+          "20",
+          "25",
+          "30",
+          "35"
         ],
-        "answer": 0,
-        "fact": "The IOC picked Milan-Cortina over Sweden's Stockholm-Åre; Cortina had previously hosted the 1956 Winter Games.",
+        "answer": 2,
+        "fact": "Italy's 10 golds, 6 silvers and 14 bronzes beat its previous best of 20 medals from Lillehammer 1994; it passed that mark on 15 February with 22 medals.",
         "difficulty": 1,
-        "asOf": "2019"
+        "asOf": "2026"
       },
       {
         "q": "In 2023, which club won Italy's Serie A title for the first time since 1990?",
@@ -1707,17 +1707,17 @@
         "asOf": "2024"
       },
       {
-        "q": "According to the Interior Ministry, about how many migrants arrived in Italy by sea in 2023?",
+        "q": "According to ISTAT's final data, Italy's annual inflation jumped in October 2026 to about what rate, up from 4.2% in September?",
         "choices": [
-          "40,000",
-          "80,000",
-          "160,000",
-          "400,000"
+          "2.4%",
+          "3.1%",
+          "5.5%",
+          "7.9%"
         ],
         "answer": 2,
-        "fact": "The 2023 total of around 157,000 was the highest since 2016; arrivals fell by more than half in 2024.",
+        "fact": "The surge was driven mainly by regulated energy prices, up 61.6% year on year versus 25.8% in September; core inflation was only 2.0%. ISTAT revised its 5.4% flash estimate up to 5.5%.",
         "difficulty": 2,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "In 2024 roughly what share of Italy's population was aged 65 or over, among the highest proportions in the world?",

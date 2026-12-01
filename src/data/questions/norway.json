@@ -1001,12 +1001,12 @@
         "asOf": "2023"
       },
       {
-        "q": "Norway's consumer price inflation peaked in October 2022 at closest to which figure?",
-        "choices": ["2%", "7.5%", "15%", "25%"],
-        "answer": 1,
-        "fact": "It was the highest reading since the late 1980s, driven by electricity, food and a weak krone that made imports dearer.",
+        "q": "At the start of 2026, Norway's population was closest to which figure, according to Statistics Norway?",
+        "choices": ["5.2 million", "5.4 million", "5.6 million", "5.9 million"],
+        "answer": 2,
+        "fact": "The population grew by about 33,000 during 2025, from roughly 5,594,000 to 5,627,000, with growth driven mainly by immigration.",
         "difficulty": 2,
-        "asOf": "2022"
+        "asOf": "2026"
       },
       {
         "q": "In September 2026, Norges Bank raised its policy rate by a quarter point to what level?",

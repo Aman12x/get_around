@@ -727,12 +727,12 @@
         "asOf": "2022"
       },
       {
-        "q": "In July 2020, Istanbul's Hagia Sophia was reopened as what?",
-        "choices": ["A mosque", "A church", "A library", "A concert hall"],
-        "answer": 0,
-        "fact": "It had served as a museum since 1934; visitors of all faiths can still enter outside prayer times.",
+        "q": "Which Turkish Mediterranean resort city hosted the COP31 UN climate summit in November 2026?",
+        "choices": ["Izmir", "Antalya", "Bodrum", "Mersin"],
+        "answer": 1,
+        "fact": "Türkiye hosted COP31 from 9 to 20 November 2026, while Australia was given the lead role in running the negotiations under a compromise deal.",
         "difficulty": 1,
-        "asOf": "2020"
+        "asOf": "2026"
       },
       {
         "q": "Which city hosted the 2023 UEFA Champions League final?",
@@ -783,12 +783,12 @@
         "asOf": "2024"
       },
       {
-        "q": "The Çanakkale 1915 Bridge, opened in March 2022, set a world record for what?",
-        "choices": ["Longest suspension-bridge main span", "Tallest bridge deck", "Longest rail bridge", "Longest floating bridge"],
-        "answer": 0,
-        "fact": "Its main span is 2,023 m long, a nod to the Republic's centenary year.",
+        "q": "After President Erdoğan inaugurated a fourth main runway in September 2026, how many runways in total does Istanbul Airport have?",
+        "choices": ["Four", "Five", "Six", "Eight"],
+        "answer": 2,
+        "fact": "The new 2,820 m concrete runway cost about €890 million and is the airport's first east-west oriented runway; it was initially used only for takeoffs.",
         "difficulty": 2,
-        "asOf": "2022"
+        "asOf": "2026"
       },
       {
         "q": "In August 2026, İlke Özyüksel Mihrioğlu won Türkiye's first European championship title in which sport, at a competition held in Istanbul?",
@@ -977,12 +977,12 @@
         "asOf": "2023"
       },
       {
-        "q": "In 2023 Turkey welcomed a record number of foreign visitors, roughly how many?",
-        "choices": ["50 million", "15 million", "30 million", "90 million"],
-        "answer": 0,
-        "fact": "Tourism revenue hit a record of around $54 billion as the weak lira made Turkey a bargain; Russians and Germans were the largest groups.",
+        "q": "Turkey's tourism revenue for 2025 set an all-time record of roughly how much?",
+        "choices": ["$45 billion", "$55 billion", "$65 billion", "$75 billion"],
+        "answer": 2,
+        "fact": "Revenue was about $65.2 billion, topping the official target. Foreign arrivals also hit a record of roughly 52.8 million, and total visitors, including Turks living abroad, reached about 63.9 million.",
         "difficulty": 1,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "After the 2023 election, Turkey's central bank raised its policy rate from 8.5% to what by March 2024?",

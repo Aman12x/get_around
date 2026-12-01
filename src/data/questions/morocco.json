@@ -791,12 +791,12 @@
         "asOf": "2026"
       },
       {
-        "q": "Which coach led Morocco to the 2022 World Cup semi-finals only months after taking charge?",
-        "choices": ["Vahid Halilhodžić", "Hervé Renard", "Walid Regragui", "Badou Zaki"],
-        "answer": 2,
-        "fact": "Appointed in August 2022, the former Morocco defender had just won the CAF Champions League with Wydad Casablanca.",
+        "q": "In November 2026 the Court of Arbitration for Sport confirmed which team as winners of the AFCON 2025 final played in Rabat, reversing a CAF ruling?",
+        "choices": ["Egypt", "Senegal", "Morocco", "Nigeria"],
+        "answer": 1,
+        "fact": "CAS upheld the 1-0 on-pitch result against hosts Morocco, overturning a CAF appeal-board decision that had ruled Senegal forfeited the final after their players briefly walked off.",
         "difficulty": 2,
-        "asOf": "2022"
+        "asOf": "2026"
       },
       {
         "q": "Whose header beat Portugal 1-0 in the 2022 World Cup quarter-final?",
@@ -1097,12 +1097,12 @@
         "asOf": "2026"
       },
       {
-        "q": "The 'Intelaka' programme, launched in February 2020, offered Moroccans what?",
-        "choices": ["Low-interest loans for young entrepreneurs", "Free vocational training", "Subsidised electric cars", "Grants to return from abroad"],
-        "answer": 0,
-        "fact": "Banks offered loans at about 2% interest, backed by state guarantees, to young people and small firms, with a 1.75% rate in rural areas.",
+        "q": "In March 2025, Bank Al-Maghrib cut Morocco's key policy rate to what level, where it was still being held in September 2026?",
+        "choices": ["3.00%", "2.50%", "2.25%", "1.75%"],
+        "answer": 2,
+        "fact": "The surprise cut from 2.5% was the third in a row after reductions in June and December 2024, and followed a 3% peak reached in 2023. The bank then held at 2.25% through 2026.",
         "difficulty": 3,
-        "asOf": "2020"
+        "asOf": "2026"
       },
       {
         "q": "Morocco's 2023 finance law set corporate tax rates to converge gradually by 2026 on a standard rate of what?",

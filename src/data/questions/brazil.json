@@ -913,12 +913,12 @@
     ],
     "society": [
       {
-        "q": "Which instant payment system, launched by Brazil's central bank in November 2020, became the country's most used way to pay?",
-        "choices": ["Pix", "Boleto", "Mercado Pago", "TED"],
+        "q": "Brazil's economy grew by roughly what percentage in 2025, according to IBGE, marking a fifth straight year of expansion?",
+        "choices": ["2.3%", "0.8%", "3.4%", "4.6%"],
         "answer": 0,
-        "fact": "Pix transfers are free for individuals and settle in seconds; within a few years it handled more transactions than credit and debit cards combined.",
+        "fact": "GDP reached R$12.7 trillion, slower than 2024's 3.4% as high interest rates bit; farming surged about 11.7% while services grew 1.8% and industry 1.4%.",
         "difficulty": 1,
-        "asOf": "2020"
+        "asOf": "2026"
       },
       {
         "q": "Brazil's official IPCA inflation for 2025 closed at roughly what, its lowest since 2018 and inside the central bank's target band?",
@@ -985,12 +985,12 @@
         "asOf": "2023"
       },
       {
-        "q": "In 2021, Brazil's government replaced Bolsa Família with a programme called what?",
-        "choices": ["Renda Cidadã", "Brasil Carinhoso", "Bolsa Verde", "Auxílio Brasil"],
+        "q": "In IBGE's December 2025 social indicators report, extreme poverty in Brazil in 2024 fell to roughly what share of the population, the lowest since the series began in 2012?",
+        "choices": ["8.1%", "5.6%", "2.0%", "3.5%"],
         "answer": 3,
-        "fact": "Auxílio Brasil raised the minimum benefit to R$400 and then R$600 in 2022; the Bolsa Família name was restored in 2023.",
+        "fact": "Extreme poverty fell from 4.4% in 2023; IBGE estimated that without social benefits such as Bolsa Família it would have been about 10.0%.",
         "difficulty": 2,
-        "asOf": "2021"
+        "asOf": "2026"
       },
       {
         "q": "Desenrola Brasil, launched in July 2023, helped Brazilians do what?",

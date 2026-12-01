@@ -855,12 +855,12 @@
         "asOf": "2022"
       },
       {
-        "q": "Which party finished second in the vote at Denmark's November 2022 general election?",
-        "choices": ["The Denmark Democrats", "The Moderates", "The Socialist People's Party", "Venstre"],
-        "answer": 3,
-        "fact": "The Social Democrats came first with 27.5%, their best result in over two decades.",
+        "q": "In October 2026, Denmark's government decided to end which type of farming, with a wind-down period running to August 2029?",
+        "choices": ["Mink farming", "Pig farming", "Fish farming", "Fur-and-feather poultry farming"],
+        "answer": 0,
+        "fact": "Denmark culled about 15 million mink in 2020 over pandemic fears; farming resumed on a much smaller scale in 2023, and only a handful of fur farms remain.",
         "difficulty": 3,
-        "asOf": "2022"
+        "asOf": "2026"
       },
       {
         "q": "Which party, founded by Inger Støjberg in 2022, won 14 seats at its first general election?",

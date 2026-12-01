@@ -1025,12 +1025,12 @@
         "asOf": "2026"
       },
       {
-        "q": "In October 2022, Kenya's inflation rate reached roughly what level, its highest in over five years?",
-        "choices": ["9.6%", "4%", "7%", "15%"],
-        "answer": 0,
-        "fact": "Food prices drove the rise, with a 2 kg packet of maize flour up by a third year on year.",
+        "q": "In February 2026, the Central Bank of Kenya cut its benchmark Central Bank Rate to what level?",
+        "choices": ["9.25%", "9.00%", "8.75%", "8.25%"],
+        "answer": 2,
+        "fact": "It was the tenth consecutive cut, and the bank also narrowed the interest-rate corridor around the rate from plus or minus 75 to 50 basis points. The rate was then held through October 2026.",
         "difficulty": 2,
-        "asOf": "2022"
+        "asOf": "2026"
       },
       {
         "q": "Opposition-led demonstrations in Kenya in March to July 2023 were mainly about what?",

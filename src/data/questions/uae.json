@@ -929,12 +929,12 @@
         "asOf": "2019"
       },
       {
-        "q": "By 2023, the population of the UAE was closest to which figure?",
-        "choices": ["3 million", "25 million", "50 million", "10 million"],
-        "answer": 3,
-        "fact": "The population was under one million at the federation's founding in 1971; most growth has come from foreign workers.",
+        "q": "According to official UAE statistics, the country's population in 2025 was closest to which figure?",
+        "choices": ["10 million", "11 million", "12 million", "14 million"],
+        "answer": 2,
+        "fact": "The Federal Competitiveness and Statistics Centre put it at about 12.06 million, up roughly 7% on 2024's 11.3 million; about 64% of residents are men.",
         "difficulty": 1,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "The UAE dirham has been pegged at a fixed rate to which currency since 1997?",

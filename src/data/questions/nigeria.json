@@ -1041,12 +1041,12 @@
         "asOf": "2024"
       },
       {
-        "q": "In February 2020, Nigeria raised its value added tax rate from 5% to what?",
-        "choices": ["6%", "7.5%", "10%", "15%"],
+        "q": "In September 2026, Nigeria's central bank cut its benchmark Monetary Policy Rate from 26.5% to what level?",
+        "choices": ["25%", "23%", "21%", "20%"],
         "answer": 1,
-        "fact": "The rise took effect on 1 February 2020 under the Finance Act; to soften it, staples such as bread, cereals, fish, flour, fruit and vegetables were made VAT-exempt.",
+        "fact": "The 350-basis-point cut, agreed at the 307th MPC meeting, was reported as the largest in the bank's history. The CBN framed it as a policy reset, not simply easing, and recalibrated the rate corridor.",
         "difficulty": 2,
-        "asOf": "2020"
+        "asOf": "2026"
       },
       {
         "q": "Construction began in 2024 on a coastal highway from Lagos to which city, roughly 700 km away?",

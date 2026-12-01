@@ -1057,12 +1057,12 @@
         "asOf": "2024"
       },
       {
-        "q": "France's '100% Santé' reform, fully in force from 2021, made certain glasses, dental prostheses and what else available with no out-of-pocket cost?",
-        "choices": ["Hearing aids", "Wheelchairs", "Physiotherapy", "Prescription drugs"],
-        "answer": 0,
-        "fact": "Patients choose from a basket of fully reimbursed products; sales of hearing aids rose sharply once they became free in 2021.",
+        "q": "According to INSEE's November 2026 release, France's ILO unemployment rate in the third quarter of 2026 was closest to which figure?",
+        "choices": ["7.4%", "8.2%", "9.1%", "6.8%"],
+        "answer": 1,
+        "fact": "The 8.2% rate was a 0.1-point dip from the second quarter's 8.3%, which had been the highest since 2020, and defied forecasts of a rise to 8.4%. It is still 0.4 points above a year earlier.",
         "difficulty": 3,
-        "asOf": "2021"
+        "asOf": "2026"
       },
       {
         "q": "According to INSEE, France's ILO unemployment rate in the second quarter of 2026 was closest to which figure?",
@@ -1089,12 +1089,12 @@
         "asOf": "2024"
       },
       {
-        "q": "In 2022 France signed more than how many new apprenticeship contracts, a record driven by hiring subsidies of several thousand euros per apprentice?",
-        "choices": ["200,000", "400,000", "800,000", "1.5 million"],
+        "q": "According to INSEE's 2026 study of 2024 living standards, what share of people in France lived below the poverty line in 2024?",
+        "choices": ["12.1%", "13.8%", "15.4%", "17.9%"],
         "answer": 2,
-        "fact": "Apprenticeship numbers nearly tripled from 2018, when fewer than 320,000 contracts were signed; the hiring aid was set at €6,000 from 2023.",
+        "fact": "The rate held steady from 2023 and remains the highest since INSEE's series began in 1996, with about 9.8 million people in metropolitan France under the threshold of roughly €1,337 a month.",
         "difficulty": 3,
-        "asOf": "2022"
+        "asOf": "2026"
       },
       {
         "q": "According to INSEE, France's public debt at the end of 2025 stood at roughly what share of GDP?",
