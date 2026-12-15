@@ -815,12 +815,12 @@
         "asOf": "2024"
       },
       {
-        "q": "What term do South Africans use for the rotating power cuts that reached record levels in 2023?",
-        "choices": ["Load shedding", "Brownouts", "Grid rationing", "Power sharing"],
-        "answer": 0,
-        "fact": "Eskom announced cuts in \"stages\" so households could plan around scheduled blackouts using apps and timetables.",
+        "q": "Which team beat the Springboks 40-34 in the inaugural Nations Championship final at Twickenham in November 2026?",
+        "choices": ["Ireland", "France", "New Zealand", "Argentina"],
+        "answer": 1,
+        "fact": "France led 20-3 at half-time and South Africa rallied with four second-half tries, but a late second try from Theo Attissogbe sealed the title for France.",
         "difficulty": 2,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "Which party finished first nationally in South Africa's local government elections of November 2026?",
@@ -921,12 +921,12 @@
         "asOf": "2026"
       },
       {
-        "q": "South Africa's 2022 census counted a population of roughly how many people?",
-        "choices": ["42 million", "52 million", "72 million", "62 million"],
-        "answer": 3,
-        "fact": "Census 2022 recorded 62.0 million people, up from 51.8 million in 2011; Gauteng remained the most populous province.",
+        "q": "In the third quarter of 2026, South Africa's official unemployment rate edged up to roughly what level?",
+        "choices": ["31.9%", "32.7%", "33.7%", "35.2%"],
+        "answer": 2,
+        "fact": "Stats SA's QLFS, released on 10 November 2026, showed the rate up 0.1 points from 33.6% in Q2, with about 8.6 million people unemployed; youth unemployment was 47.3%.",
         "difficulty": 1,
-        "asOf": "2022"
+        "asOf": "2026"
       },
       {
         "q": "From 1 March 2026, South Africa's national minimum wage rose to roughly how much per hour?",
@@ -945,12 +945,12 @@
         "asOf": "2020"
       },
       {
-        "q": "In 2022 the World Bank described South Africa as the most unequal country in the world, using which measure?",
-        "choices": ["Gini coefficient", "Human Development Index", "GDP per capita", "Big Mac index"],
-        "answer": 0,
-        "fact": "The World Bank's 2022 report put the Gini coefficient at about 0.63 and found that race still explained a large part of the gap in incomes.",
+        "q": "South Africa's economy grew by how much in the third quarter of 2026, avoiding a technical recession?",
+        "choices": ["0.1%", "0.4%", "1.2%", "2.0%"],
+        "answer": 1,
+        "fact": "Stats SA reported the 0.4% quarterly rise on 1 December 2026 after a revised 0.1% contraction in Q2; household spending rose 0.8%, while mining output fell 5.9%.",
         "difficulty": 1,
-        "asOf": "2022"
+        "asOf": "2026"
       },
       {
         "q": "South Africa's annual consumer inflation in October 2026 hit about what rate, its highest since May 2024?",

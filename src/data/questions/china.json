@@ -751,12 +751,12 @@
         "asOf": "2026"
       },
       {
-        "q": "Who became Premier of China in March 2023, succeeding Li Keqiang?",
-        "choices": ["Li Qiang", "Wang Yang", "Han Zheng", "Zhao Leji"],
-        "answer": 0,
-        "fact": "Before becoming Premier, Li Qiang served as the Communist Party Secretary of Shanghai, China's largest city.",
+        "q": "In December 2026, the leader of which country made a state visit to Beijing and was welcomed by Xi Jinping at the Great Hall of the People?",
+        "choices": ["Vietnam", "Mongolia", "Kazakhstan", "North Korea"],
+        "answer": 3,
+        "fact": "Kim Jong Un's trip came months after Xi Jinping's own June 2026 state visit to Pyongyang, and was described as the first state visit to China by a North Korean leader.",
         "difficulty": 2,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "In November 2026, an astronaut from which country flew aboard China's Shenzhou-24 as the first foreigner to visit the Tiangong space station?",
@@ -791,12 +791,12 @@
         "asOf": "2024"
       },
       {
-        "q": "In which Chinese city were the first cases of COVID-19 reported in December 2019?",
-        "choices": ["Shanghai", "Guangzhou", "Chongqing", "Wuhan"],
-        "answer": 3,
-        "fact": "Wuhan straddles the Yangtze and Han rivers and is known for re gan mian, 'hot dry noodles', a popular breakfast dish.",
+        "q": "In December 2026, China extended its 30-day visa-free entry policy for visitors from dozens of countries until the end of which year?",
+        "choices": ["2027", "2029", "2028", "2030"],
+        "answer": 2,
+        "fact": "Announced on 1 December 2026, the extension covers citizens of 49 countries, including most European nations, for tourism, business, family visits and transit.",
         "difficulty": 1,
-        "asOf": "2019"
+        "asOf": "2026"
       },
       {
         "q": "Which Chinese animated film became the highest-grossing animated film of all time in 2025?",
@@ -1073,12 +1073,12 @@
         "asOf": "2026"
       },
       {
-        "q": "According to the 2020 census, roughly what share of China's population lived in urban areas?",
-        "choices": ["44%", "64%", "78%", "90%"],
+        "q": "According to China's 2025 statistical communiqué, roughly what share of the population lived in cities at the end of 2025?",
+        "choices": ["58%", "68%", "74%", "80%"],
         "answer": 1,
-        "fact": "The urban share was only about 36% at the 2000 census; by the end of 2024 it had reached roughly 67%.",
+        "fact": "The 67.89% rate was up 0.89 points on 2024, with about 954 million urban residents; it stood at 63.89% in 2020 and only about 36% in 2000.",
         "difficulty": 3,
-        "asOf": "2024"
+        "asOf": "2026"
       },
       {
         "q": "According to official figures, by roughly what rate did China's economy grow in 2025 as a whole?",
@@ -1097,12 +1097,12 @@
         "asOf": "2026"
       },
       {
-        "q": "In May 2024, China cut the minimum mortgage down-payment for first-time home buyers to what share of the price?",
-        "choices": ["10%", "25%", "15%", "30%"],
+        "q": "At the end of 2025, roughly what share of China's population was aged 60 or over?",
+        "choices": ["15%", "19%", "23%", "28%"],
         "answer": 2,
-        "fact": "The package also scrapped the national floor on mortgage rates and offered 300 billion yuan of cheap central-bank funding for local governments to buy unsold homes.",
+        "fact": "That is about 323 million people, roughly 13 million more than a year earlier; people aged 65 and over numbered about 224 million, or 15.9% of the population.",
         "difficulty": 3,
-        "asOf": "2024"
+        "asOf": "2026"
       },
       {
         "q": "What is the name of China's central bank digital currency, piloted in cities from 2020?",

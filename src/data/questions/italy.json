@@ -1289,17 +1289,17 @@
         "asOf": "2022"
       },
       {
-        "q": "Which northern region was the epicentre of Italy's first COVID-19 wave in early 2020?",
+        "q": "Which country did Italy beat in the November 2026 Davis Cup final in Bologna to win a fourth straight title?",
         "choices": [
-          "Lombardy",
-          "Sicily",
-          "Sardinia",
-          "Campania"
+          "France",
+          "Spain",
+          "Argentina",
+          "Australia"
         ],
-        "answer": 0,
-        "fact": "The Lombard town of Codogno recorded Italy's first known locally transmitted COVID-19 case in February 2020.",
+        "answer": 1,
+        "fact": "Musetti and Vavassori clinched the 2-1 win in the deciding doubles; Italy became the first nation to win four straight Davis Cups since the United States won five in a row (1968-72).",
         "difficulty": 2,
-        "asOf": "2020"
+        "asOf": "2026"
       },
       {
         "q": "Which architect designed Genoa's San Giorgio Bridge, opened in 2020 to replace the collapsed Morandi Bridge?",
@@ -1681,17 +1681,17 @@
         "asOf": "2026"
       },
       {
-        "q": "In 2023 the unemployment rate among Italians aged 15 to 24 was roughly what?",
+        "q": "In the first quarter of 2026, ISTAT reported Italy's seasonally adjusted employment rate hit a record high of about what level?",
         "choices": [
-          "8%",
-          "22%",
-          "36%",
-          "50%"
+          "58.4%",
+          "60.1%",
+          "62.7%",
+          "66.3%"
         ],
-        "answer": 1,
-        "fact": "Youth unemployment had exceeded 40% in 2014; the 2023 figure of about 22% was the lowest in over a decade, though still well above the EU average.",
+        "answer": 2,
+        "fact": "ISTAT put unemployment at 5.3% in the same quarter, the lowest since its quarterly series began in 2004, with about 24.2 million people in work; Italy's employment rate is still below the EU average.",
         "difficulty": 2,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "Which world's-oldest bank, rescued by the Italian state in 2017, saw the Treasury begin selling down its stake in 2023?",

@@ -1564,17 +1564,17 @@
         "asOf": "2024"
       },
       {
-        "q": "Egypt's annual urban inflation rate peaked in September 2023 at roughly what level?",
+        "q": "Egypt's annual urban inflation rate in November 2026 jumped to roughly what level, according to CAPMAS?",
         "choices": [
-          "8%",
-          "18%",
-          "38%",
-          "78%"
+          "10.3%",
+          "12.7%",
+          "14.3%",
+          "16.8%"
         ],
         "answer": 2,
-        "fact": "It was a record for Egypt, driven by a weaker pound and import costs; food inflation was even higher at over 70%.",
+        "fact": "Released on 10 December 2026, it was up from 12.7% in October and above the 13.1% analysts expected, driven by vegetables, which were up about 40% on a year earlier.",
         "difficulty": 1,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "From 2023, Egypt's government ministries began moving out of Cairo to which newly built city?",

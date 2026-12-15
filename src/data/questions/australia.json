@@ -807,12 +807,12 @@
         "asOf": "2024"
       },
       {
-        "q": "Which Australian swimmer, nicknamed 'the Terminator', beat Katie Ledecky to 400 m freestyle gold at the Tokyo Olympics in 2021?",
-        "choices": ["Ariarne Titmus", "Emma McKeon", "Kaylee McKeown", "Mollie O'Callaghan"],
+        "q": "Who became Premier of Victoria after the Liberal-National Coalition won the state election on 28 November 2026?",
+        "choices": ["Jess Wilson", "Ben Carroll", "Jacinta Allan", "Brad Battin"],
         "answer": 0,
-        "fact": "Her coach Dean Boxall's wild celebration in the stands became one of the most-shared moments of the Games.",
+        "fact": "The win ended Labor's 12 years in power in Victoria. Wilson became the state's 51st premier, and Labor leader Ben Carroll lost his own seat.",
         "difficulty": 2,
-        "asOf": "2021"
+        "asOf": "2026"
       },
       {
         "q": "How many gold medals did Australia win at the Paris 2024 Olympics, its best tally ever?",
@@ -937,12 +937,12 @@
         "asOf": "2026"
       },
       {
-        "q": "In 2024, the Australian Bureau of Statistics reported that the country's population had passed which milestone?",
-        "choices": ["24 million", "27 million", "30 million", "33 million"],
+        "q": "The Australian Bureau of Statistics reported Australia's seasonally adjusted unemployment rate for October 2026 at what level?",
+        "choices": ["4.3%", "4.9%", "5.4%", "4.5%"],
         "answer": 1,
-        "fact": "Growth was driven mostly by overseas migration rather than births; the population had only passed 25 million in 2018.",
+        "fact": "Released on 19 November 2026, 4.9% was the highest rate since October 2021 and up from 4.7% in September. Youth unemployment (15-24) rose to 11.3%.",
         "difficulty": 1,
-        "asOf": "2024"
+        "asOf": "2026"
       },
       {
         "q": "In which year did Australia's revised 'stage 3' income tax cuts, which gave a cut to every taxpayer, take effect?",

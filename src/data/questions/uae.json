@@ -823,12 +823,12 @@
         "asOf": "2026"
       },
       {
-        "q": "In June 2023, the UAE introduced a federal corporate tax at what headline rate?",
-        "choices": ["5%", "15%", "9%", "20%"],
-        "answer": 2,
-        "fact": "It applies to business profits above AED 375,000; the UAE had introduced a 5% VAT in 2018.",
+        "q": "In December 2026, which Frank Gehry-designed museum finally opened to the public on Abu Dhabi's Saadiyat Island?",
+        "choices": ["Louvre Abu Dhabi", "Guggenheim Abu Dhabi", "Zayed National Museum", "Natural History Museum Abu Dhabi"],
+        "answer": 1,
+        "fact": "It opened on 11 December 2026, about 20 years after it was first announced, and is the largest of the four Guggenheim museums, joining New York, Venice and Bilbao.",
         "difficulty": 2,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "Which group of major emerging economies did the UAE join in January 2024?",

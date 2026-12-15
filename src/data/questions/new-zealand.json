@@ -719,12 +719,12 @@
         "asOf": "2026"
       },
       {
-        "q": "Whakaari/White Island, which erupted on 9 December 2019, lies in which bay?",
-        "choices": ["Tasman Bay", "Bay of Islands", "Bay of Plenty", "Hawke Bay"],
-        "answer": 2,
-        "fact": "The eruption killed 22 people, most of them visitors on tours of the active crater.",
+        "q": "Which party won the most seats in the final official result of New Zealand's November 2026 election?",
+        "choices": ["Labour", "National", "Greens", "NZ First"],
+        "answer": 1,
+        "fact": "Labour led the party vote (29.88% to 28.35%), but National won more electorates and so more seats, 40 to 36. Neither bloc reached the 66 seats needed in the 130-seat Parliament.",
         "difficulty": 1,
-        "asOf": "2019"
+        "asOf": "2026"
       },
       {
         "q": "At the October 2020 election, which party won the first outright majority under MMP?",
@@ -913,12 +913,12 @@
     ],
     "society": [
       {
-        "q": "In 2020, New Zealand's population passed which milestone for the first time?",
-        "choices": ["4 million", "5 million", "6 million", "7 million"],
+        "q": "In December 2026, the Reserve Bank of New Zealand lifted its Official Cash Rate by 25 basis points to what level?",
+        "choices": ["2.75%", "3.00%", "3.25%", "3.50%"],
         "answer": 1,
-        "fact": "Stats NZ estimated the mark was reached in March 2020, only 17 years after the population passed 4 million, thanks largely to migration.",
+        "fact": "It was the third rise of the 2026 tightening cycle, after hikes in July and September, with a hold in October by a 4-3 vote. The bank said further increases were likely to be required as inflation stays above its 1-3% band.",
         "difficulty": 1,
-        "asOf": "2020"
+        "asOf": "2026"
       },
       {
         "q": "New Zealand's annual inflation rate peaked in the June 2022 quarter at roughly what level?",

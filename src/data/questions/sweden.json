@@ -807,12 +807,12 @@
         "asOf": "2024"
       },
       {
-        "q": "Swedish geneticist Svante Pääbo won the 2022 Nobel Prize in Physiology or Medicine for work on what?",
-        "choices": ["CRISPR gene editing", "mRNA vaccines", "The genomes of extinct human relatives", "Circadian rhythms"],
-        "answer": 2,
-        "fact": "His father, Sune Bergström, won the same prize in 1982.",
+        "q": "In November 2026, which party joined Ulf Kristersson's new Swedish government, returning to cabinet for the first time since 2014?",
+        "choices": ["The Sweden Democrats", "The Centre Party", "The Green Party", "The Left Party"],
+        "answer": 1,
+        "fact": "The Riksdag approved Kristersson 127 to 158 after a 78-day deadlock; the Sweden Democrats abstained and now support the four-party minority government from outside.",
         "difficulty": 2,
-        "asOf": "2022"
+        "asOf": "2026"
       },
       {
         "q": "After Sweden's September 2026 general election, which bloc won a narrow majority of 176 of the 349 Riksdag seats?",
@@ -961,12 +961,12 @@
         "asOf": "2023"
       },
       {
-        "q": "In a 2022 Riksbank survey, roughly what share of Swedes said they had paid for their most recent purchase in cash?",
-        "choices": ["About 25%", "About 45%", "About 60%", "About 8%"],
-        "answer": 3,
-        "fact": "Sweden is one of the world's most cashless societies; the mobile payment app Swish, launched by the big banks in 2012, is used by most of the adult population.",
+        "q": "Measured by the CPIF index the Riksbank targets, Swedish inflation averaged roughly what rate over the whole of 2025?",
+        "choices": ["1.2%", "2.6%", "4.1%", "0.7%"],
+        "answer": 1,
+        "fact": "CPIF averaged 2.6% in 2025, up from 1.9% in 2024, and eased to 2.1% by December. The headline CPI, which includes mortgage interest costs, was far lower, at only 0.3% in December 2025.",
         "difficulty": 1,
-        "asOf": "2022"
+        "asOf": "2026"
       },
       {
         "q": "Sweden's population grew by only about 17,800 people in 2025, its smallest annual increase in roughly how many years?",

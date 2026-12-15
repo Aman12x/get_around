@@ -945,12 +945,12 @@
         "asOf": "2021"
       },
       {
-        "q": "Mexico's 2020 census counted roughly how many inhabitants?",
-        "choices": ["96 million", "126 million", "156 million", "186 million"],
+        "q": "Mexico's annual inflation closed 2025 at roughly what rate, its lowest year-end reading since 2020?",
+        "choices": ["2.9%", "3.7%", "4.9%", "5.6%"],
         "answer": 1,
-        "fact": "INEGI counted 126,014,024 people; women made up 51.2% of the population and the median age was 29.",
+        "fact": "INEGI put December 2025 inflation at 3.69%, down from 4.21% a year earlier; core inflation was 4.33%. Banxico's target is 3% with a tolerance of one point either side.",
         "difficulty": 1,
-        "asOf": "2020"
+        "asOf": "2026"
       },
       {
         "q": "Mexico's annual inflation peaked in 2022 at roughly what rate, the highest in more than two decades?",
@@ -1049,12 +1049,12 @@
         "asOf": "2025"
       },
       {
-        "q": "Roughly what share of Mexico's workers were in informal employment, according to INEGI, in 2023?",
-        "choices": ["25%", "40%", "55%", "70%"],
+        "q": "In the fourth quarter of 2025, INEGI put Mexico's informal employment rate at roughly what share of employed people?",
+        "choices": ["45%", "50%", "55%", "62%"],
         "answer": 2,
-        "fact": "Around 32 million people worked without social security coverage; the rate has hovered near 55% for years despite record formal job creation.",
+        "fact": "The 55.0% rate was up from 54.5% a year earlier and the highest in about three years, as informal jobs rose by roughly 494,000 over the year.",
         "difficulty": 2,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "After cutting at every one of its eight policy meetings in 2025, Banxico ended the year with its benchmark interest rate at what level?",

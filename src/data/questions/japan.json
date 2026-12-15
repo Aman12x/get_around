@@ -831,12 +831,12 @@
         "asOf": "2024"
       },
       {
-        "q": "Which Japanese prime minister hosted the G7 summit in his home constituency of Hiroshima in May 2023?",
-        "choices": ["Yoshihide Suga", "Shigeru Ishiba", "Fumio Kishida", "Taro Kono"],
-        "answer": 2,
-        "fact": "As a boy Fumio Kishida lived in New York, where his father was posted, and attended a public elementary school in Queens.",
+        "q": "In December 2026, UNESCO added which traditional Japanese art of brush-and-ink writing to its Intangible Cultural Heritage list?",
+        "choices": ["Shodo (calligraphy)", "Ikebana (flower arranging)", "Sumi-e (ink painting)", "Origami (paper folding)"],
+        "answer": 0,
+        "fact": "Shodo became Japan's 24th entry on the list, following traditional sake-making in 2024. Chinese and Arabic calligraphy were already listed.",
         "difficulty": 2,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "In November 2026, the main hall of which castle on Okinawa reopened to the public, seven years after a devastating fire?",

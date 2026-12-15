@@ -831,12 +831,12 @@
         "asOf": "2023"
       },
       {
-        "q": "Which striker overtook Thierry Henry in December 2022 to become France's all-time top goalscorer?",
-        "choices": ["Antoine Griezmann", "Olivier Giroud", "Kylian Mbappé", "Michel Platini"],
-        "answer": 1,
-        "fact": "Giroud retired from international football after Euro 2024 with 57 goals for France. Kylian Mbappé broke his record at the 2026 World Cup.",
+        "q": "Which French striker became the all-time top scorer in men's World Cup history at the 2026 tournament, overtaking Lionel Messi?",
+        "choices": ["Olivier Giroud", "Antoine Griezmann", "Just Fontaine", "Kylian Mbappé"],
+        "answer": 3,
+        "fact": "Mbappé reached 22 World Cup goals in the third-place match and ended the 2026 tournament with 10 goals. He also passed Giroud as France's all-time top scorer.",
         "difficulty": 2,
-        "asOf": "2022"
+        "asOf": "2026"
       },
       {
         "q": "In June 2024, President Macron dissolved the National Assembly after his camp's heavy defeat in which vote?",
@@ -1073,12 +1073,12 @@
         "asOf": "2026"
       },
       {
-        "q": "According to INSEE, roughly what share of people in France lived below the poverty line in 2023?",
-        "choices": ["5%", "15%", "25%", "35%"],
-        "answer": 1,
-        "fact": "The rate of 15.4% was the highest since INSEE's series began in 1996; the poverty line is set at 60% of median income.",
+        "q": "Since the automatic revaluation of 1 June 2026, what is France's gross hourly SMIC (minimum wage)?",
+        "choices": ["€11.88", "€12.02", "€12.31", "€12.65"],
+        "answer": 2,
+        "fact": "The 2.41% rise lifted the monthly gross SMIC to about €1,867. It was triggered because prices had risen over 2% since the last increase, and the labour minister said it was not a discretionary 'coup de pouce'.",
         "difficulty": 3,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "France's public deficit for 2024 came in at roughly what share of GDP, far above the EU's 3% limit?",

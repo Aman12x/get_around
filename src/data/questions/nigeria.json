@@ -993,12 +993,12 @@
         "asOf": "2024"
       },
       {
-        "q": "Nigeria's late 2022 decision to redesign three banknotes led to what in early 2023?",
-        "choices": ["A nationwide cash shortage", "A ban on mobile money", "A new ₦5,000 note", "A switch to the CFA franc"],
-        "answer": 0,
-        "fact": "Queues formed at ATMs and the Supreme Court extended the life of the old ₦200, ₦500 and ₦1,000 notes.",
+        "q": "At its November 2026 meeting, what did Nigeria's central bank do with its benchmark Monetary Policy Rate?",
+        "choices": ["Cut it again to 20%", "Held it at 23%", "Raised it to 25%", "Held it at 26.5%"],
+        "answer": 1,
+        "fact": "The MPC's 308th meeting kept the rate at 23% after September's 350-basis-point cut. Inflation had slowed to 14.06% in October, though the naira was weakening before January's election.",
         "difficulty": 2,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "In June 2025, Nigeria's president signed tax reform laws that make which new body the main federal tax collector, replacing the FIRS?",

@@ -847,12 +847,12 @@
         "asOf": "2021"
       },
       {
-        "q": "Petra welcomed more than how many visitors in 2019, a record year for the site?",
-        "choices": ["Half a million", "One million", "Two million", "Five million"],
-        "answer": 1,
-        "fact": "Most visitors enter through the Siq, a winding gorge about 1.2 km long with walls up to 80 metres high.",
+        "q": "In December 2026, Jordan hosted a conference at the Dead Sea where over 130 states backed a declaration on what subject?",
+        "choices": ["Sharing scarce river water", "Protecting coral reefs", "Preserving humanity in war", "Ending plastic pollution"],
+        "answer": 2,
+        "fact": "The Declaration on Preserving Humanity in War, adopted on 7 December, grew from a global initiative launched by Jordan, Brazil, China, France, Kazakhstan and South Africa with the ICRC.",
         "difficulty": 2,
-        "asOf": "2019"
+        "asOf": "2026"
       },
       {
         "q": "Who was appointed Jordan's prime minister in October 2020?",
@@ -871,12 +871,12 @@
         "asOf": "2024"
       },
       {
-        "q": "In 2019 SESAME, the synchrotron near Allan, became the world's first accelerator facility powered by what?",
-        "choices": ["Solar energy", "Nuclear fusion", "Geothermal steam", "Hydrogen fuel cells"],
-        "answer": 0,
-        "fact": "A dedicated solar power plant supplies its electricity, easing the energy bills of a lab shared by eight Middle Eastern members.",
+        "q": "Which Jordanian marine site was inscribed on the UNESCO World Heritage List in July 2026?",
+        "choices": ["Azraq Wetland Reserve", "Dana Biosphere Reserve", "Dead Sea shoreline", "Aqaba Marine Reserve"],
+        "answer": 3,
+        "fact": "At the Gulf of Aqaba's northern tip, it is valued for heat-resilient corals; UNDP calls it Jordan's first World Heritage property inscribed solely under natural criteria.",
         "difficulty": 3,
-        "asOf": "2019"
+        "asOf": "2026"
       },
       {
         "q": "Which 2021 Netflix drama, set at an elite girls' school in Amman, was created by Tima Shomali?",
@@ -1025,12 +1025,12 @@
         "asOf": "2026"
       },
       {
-        "q": "In December 2022 lorry drivers in southern Jordan went on strike over the price of what?",
-        "choices": ["Bread", "Tyres", "Diesel", "Electricity"],
-        "answer": 2,
-        "fact": "The protests began in the city of Ma'an after fuel prices rose with world oil markets, and spread to other southern towns.",
+        "q": "In June 2025 the IMF approved a roughly $700 million arrangement for Jordan under which facility, focused on energy, water and fiscal resilience?",
+        "choices": ["Resilience and Sustainability Facility", "Rapid Financing Instrument", "Flexible Credit Line", "Poverty Reduction and Growth Trust"],
+        "answer": 0,
+        "fact": "It runs alongside Jordan's four-year Extended Fund Facility from January 2024; in June 2026 the Fund completed the fifth EFF and second RSF reviews, unlocking about $188 million.",
         "difficulty": 2,
-        "asOf": "2022"
+        "asOf": "2026"
       },
       {
         "q": "How often does Jordan's government reset the official price of petrol and diesel?",
