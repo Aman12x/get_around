@@ -831,12 +831,12 @@
         "asOf": "2023"
       },
       {
-        "q": "In January 2019, a mining tailings dam collapsed near which town in Minas Gerais?",
-        "choices": ["Brumadinho", "Mariana", "Ouro Preto", "Itabira"],
-        "answer": 0,
-        "fact": "The collapse of the Vale-owned dam killed about 270 people, one of Brazil's worst industrial disasters.",
+        "q": "Which Brazilian club won the 2026 Copa Libertadores final in Montevideo on 28 November, beating Argentina's Estudiantes 1-0?",
+        "choices": ["Flamengo", "Palmeiras", "Botafogo", "Cruzeiro"],
+        "answer": 1,
+        "fact": "It was Palmeiras' fourth Libertadores title, after 1999, 2020 and 2021, and it avenged their loss to Flamengo in the 2025 final.",
         "difficulty": 2,
-        "asOf": "2019"
+        "asOf": "2026"
       },
       {
         "q": "Who was elected as Lula's vice president in October 2022, despite having once run against him?",

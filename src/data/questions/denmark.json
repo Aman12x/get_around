@@ -1097,12 +1097,12 @@
         "asOf": "2024"
       },
       {
-        "q": "Denmark's new Holiday Act, in force from September 2020, changed what for employees?",
-        "choices": ["A sixth week of holiday became law", "Holiday pay was abolished", "All holiday must be taken in July", "Holiday can be taken in the same year it is earned"],
-        "answer": 3,
-        "fact": "Under the old system holiday earned in one calendar year could only be taken from the following May; the change brought Denmark in line with EU rules.",
+        "q": "From 2026, Danish income tax gained a new 'mellemskat' (middle tax) bracket. What is its rate on income above the threshold?",
+        "choices": ["5%", "10%", "7.5%", "15%"],
+        "answer": 2,
+        "fact": "The middle tax kicks in at about 641,200 kroner after labour-market contribution, replacing the old single top-tax threshold of 611,800 kroner; the regular top tax now starts higher, at about 777,900.",
         "difficulty": 3,
-        "asOf": "2020"
+        "asOf": "2026"
       },
       {
         "q": "In December 2022, Danske Bank agreed to pay about 2 billion US dollars over money-laundering failures at its branch in which country?",

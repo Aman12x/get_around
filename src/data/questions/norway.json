@@ -815,12 +815,12 @@
         "asOf": "2025"
       },
       {
-        "q": "In 2022, Norway overtook which country to become the largest supplier of natural gas to the European Union?",
-        "choices": ["Algeria", "Russia", "Azerbaijan", "Libya"],
-        "answer": 1,
-        "fact": "Norwegian gas flows through a network of subsea pipelines thousands of kilometres long to Germany, Britain and beyond.",
+        "q": "Who was announced in Oslo in October 2026 as the winner of the Nobel Peace Prize?",
+        "choices": ["Greta Thunberg", "Denis Mukwege", "Navi Pillay", "Volodymyr Zelensky"],
+        "answer": 2,
+        "fact": "The Norwegian Nobel Committee honoured the former UN human rights chief for promoting peace and international law, stressing that the rule of law underpins peace.",
         "difficulty": 2,
-        "asOf": "2022"
+        "asOf": "2026"
       },
       {
         "q": "At the 2026 World Cup, Norway beat which team 2-1 in the round of 16, both goals scored by Erling Haaland?",

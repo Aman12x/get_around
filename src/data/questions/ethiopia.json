@@ -839,12 +839,12 @@
         "asOf": "2025"
       },
       {
-        "q": "Unity Park, opened in Addis Ababa in October 2019, lies in the grounds of which historic site?",
-        "choices": ["Menelik II's palace", "Africa Hall", "Holy Trinity Cathedral", "Meskel Square"],
-        "answer": 0,
-        "fact": "Visitors can tour former royal halls and banqueting rooms, as well as gardens and a zoo.",
+        "q": "Which city hosted the Conference on Public Health in Africa (CPHIA), co-hosted by Africa CDC, in November 2026?",
+        "choices": ["Nairobi", "Addis Ababa", "Kigali", "Accra"],
+        "answer": 1,
+        "fact": "The five-day event ended on 27 November 2026, drawing about 29,000 people in person and 270,000 online under the theme 'Africa's Health Security and Sovereignty'.",
         "difficulty": 2,
-        "asOf": "2019"
+        "asOf": "2026"
       },
       {
         "q": "In August 2025, the original 'Lucy' fossil went on display outside Ethiopia in which European capital?",

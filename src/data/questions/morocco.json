@@ -887,12 +887,12 @@
         "asOf": "2026"
       },
       {
-        "q": "Which Moroccan tradition did UNESCO add to its intangible cultural heritage list in December 2021?",
-        "choices": ["Gnawa", "Couscous", "Tbourida", "Malhun"],
-        "answer": 2,
-        "fact": "In tbourida, rows of horsemen in traditional dress charge in unison and fire their muskets at the same instant.",
+        "q": "Which country beat Morocco 1-0 in the final of the 2026 Amputee Football World Cup in Mexico?",
+        "choices": ["Turkey", "Ghana", "Angola", "Brazil"],
+        "answer": 1,
+        "fact": "It was Ghana's first world title in the sport and the first all-African final in the tournament's history. Angola had been the only other African champion, in 2018.",
         "difficulty": 3,
-        "asOf": "2021"
+        "asOf": "2026"
       },
       {
         "q": "Which Casablanca club won the CAF Champions League in May 2022?",
@@ -945,12 +945,12 @@
         "asOf": "2023"
       },
       {
-        "q": "Morocco's unemployment rate, as measured by the HCP, stood at roughly what in 2024?",
-        "choices": ["5%", "13%", "21%", "29%"],
+        "q": "According to the HCP's new labour-force survey, Morocco's unemployment rate in the third quarter of 2026 was roughly what?",
+        "choices": ["7.5%", "10.5%", "13.5%", "16.5%"],
         "answer": 1,
-        "fact": "The 13.3% rate meant about 1.6 million people were jobless; among 15 to 24-year-olds it was about 37%, and urban unemployment far exceeded rural.",
+        "fact": "About 1.22 million people were jobless: 12.5% in cities and 6.9% in rural areas. The HCP warns the new EMO survey is not directly comparable with the old ENE series.",
         "difficulty": 1,
-        "asOf": "2024"
+        "asOf": "2026"
       },
       {
         "q": "In December 2023, Morocco launched a programme of monthly payments to low-income families with children, known as what?",

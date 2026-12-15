@@ -711,12 +711,12 @@
     ],
     "current-affairs": [
       {
-        "q": "In October 2019, Eliud Kipchoge became the first person to run a marathon distance in under two hours, in which city?",
-        "choices": ["Vienna", "Berlin", "London", "Monza"],
+        "q": "In November 2026, Kenya's women's rugby sevens team won gold at the Youth Olympic Games in which city?",
+        "choices": ["Dakar", "Buenos Aires", "Lausanne", "Nairobi"],
         "answer": 0,
-        "fact": "He ran 1:59:40 with rotating pacers and a pace car, so the run was not eligible as an official world record.",
+        "fact": "Kenya beat Australia 17-12 in the final with a golden-point try in extra time. It was reported as Kenya's first Olympic gold in a team sport and the first African rugby sevens gold at the Olympic or Youth Olympic Games.",
         "difficulty": 1,
-        "asOf": "2019"
+        "asOf": "2026"
       },
       {
         "q": "Who won Kenya's presidential election held in August 2022?",
@@ -1049,12 +1049,12 @@
         "asOf": "2024"
       },
       {
-        "q": "Just before the August 2022 election, Kenya's government subsidised a 2 kg packet of maize flour to what price?",
-        "choices": ["KSh 50", "KSh 150", "KSh 200", "KSh 100"],
-        "answer": 3,
-        "fact": "Unsubsidised unga had topped KSh 200; the subsidy was suspended in mid-August 2022 for lack of funds and was not revived by the incoming government.",
+        "q": "In April 2026, to ease an oil price surge, Kenya cut VAT on fuel from 16% to what rate?",
+        "choices": ["4%", "8%", "12%", "14%"],
+        "answer": 1,
+        "fact": "President Ruto signed the VAT amendment on 17 April, initially for three months. The Kenya Revenue Authority forwent about KSh 9.1 billion in tax over the first two months.",
         "difficulty": 2,
-        "asOf": "2022"
+        "asOf": "2026"
       },
       {
         "q": "In February 2023, monthly NSSF pension contributions for Kenyan employees rose from a flat KSh 200 to up to what?",

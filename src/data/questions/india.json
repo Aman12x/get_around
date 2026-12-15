@@ -1354,17 +1354,17 @@
         "asOf": "2023"
       },
       {
-        "q": "In August 2019, India ended the special constitutional status of which region under Article 370?",
+        "q": "After winning the 2026 final in Ahmedabad, how many men's T20 World Cup titles does India have, a record for any team?",
         "choices": [
-          "Jammu and Kashmir",
-          "Nagaland",
-          "Sikkim",
-          "Goa"
+          "Two",
+          "Three",
+          "Four",
+          "One"
         ],
-        "answer": 0,
-        "fact": "The former state was reorganised into two union territories: Jammu and Kashmir, and Ladakh.",
+        "answer": 1,
+        "fact": "India beat New Zealand by 96 runs on 8 March 2026, becoming the first team to retain the title and the first to win it at home, posting 255/5, the highest total in a final.",
         "difficulty": 1,
-        "asOf": "2019"
+        "asOf": "2026"
       },
       {
         "q": "Which team beat India in the final of the 2023 Men's Cricket World Cup in Ahmedabad?",
@@ -1668,30 +1668,30 @@
         "asOf": "2022"
       },
       {
-        "q": "India's National Family Health Survey for 2019-21 found the total fertility rate had fallen to what?",
+        "q": "India's economy grew by roughly what rate in the July-September 2026 quarter, according to official data released on 30 November 2026?",
         "choices": [
-          "1.2",
-          "2.0",
-          "2.8",
-          "3.5"
+          "6.2%",
+          "7.9%",
+          "8.9%",
+          "5.4%"
         ],
         "answer": 1,
-        "fact": "That is below the replacement level of 2.1 for the first time, though rates stay higher in states such as Bihar and Uttar Pradesh.",
+        "fact": "Growth edged up from 7.8% in April-June 2026, driven by manufacturing, construction and exports, while agriculture grew slowly and mining contracted.",
         "difficulty": 2,
-        "asOf": "2021"
+        "asOf": "2026"
       },
       {
-        "q": "India's official unemployment rate in the 2022-23 Periodic Labour Force Survey was roughly what?",
+        "q": "On 4 December 2026, the Reserve Bank of India raised its policy repo rate by 50 basis points to what level?",
         "choices": [
-          "8%",
-          "15%",
-          "3%",
-          "23%"
+          "5.75%",
+          "6.25%",
+          "6.50%",
+          "6.00%"
         ],
-        "answer": 2,
-        "fact": "The low headline figure of 3.2% masks high youth unemployment and widespread informal or self-employed work.",
+        "answer": 3,
+        "fact": "The Monetary Policy Committee voted 5-1 for the hike and kept its 'calibrated tightening' stance. Retail inflation had hit 6.09% in October, above the RBI's 6% upper limit.",
         "difficulty": 2,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "The ILO's 2024 India Employment Report found young people made up roughly what share of India's unemployed?",

@@ -728,9 +728,9 @@
       },
       {
         "q": "Which Turkish Mediterranean resort city hosted the COP31 UN climate summit in November 2026?",
-        "choices": ["Izmir", "Antalya", "Bodrum", "Mersin"],
+        "choices": ["Bodrum", "Antalya", "Izmir", "Mersin"],
         "answer": 1,
-        "fact": "Türkiye hosted COP31 from 9 to 20 November 2026, while Australia was given the lead role in running the negotiations under a compromise deal.",
+        "fact": "COP31 ran 9-22 November 2026, two days over schedule. Delegates agreed on 36 agenda items but did not adopt the proposed headline 'Antalya Pact' decision.",
         "difficulty": 1,
         "asOf": "2026"
       },
@@ -1097,12 +1097,12 @@
         "asOf": "2023"
       },
       {
-        "q": "In January 2024 Turkey raised the lowest monthly state pension to how many lira?",
-        "choices": ["5,000", "10,000", "20,000", "40,000"],
-        "answer": 1,
-        "fact": "Successive rises took the floor to 16,881 lira by July 2025; millions of retirees depend on the minimum amount.",
+        "q": "In January 2026 Turkey raised the lowest monthly state pension from 16,881 lira to how many lira?",
+        "choices": ["18,000", "23,500", "20,000", "28,075"],
+        "answer": 2,
+        "fact": "The 18.4% rise to 20,000 lira applied from 1 January 2026 and passed parliament after a scuffle in the chamber. The opposition said the floor should match the minimum wage, roughly 28,000 lira net.",
         "difficulty": 3,
-        "asOf": "2024"
+        "asOf": "2026"
       },
       {
         "q": "In what year did the Başakşehir Çam and Sakura City Hospital, one of Europe's largest, open in Istanbul?",
