@@ -791,12 +791,12 @@
         "asOf": "2025"
       },
       {
-        "q": "Which Norwegian tennis player reached the men's singles final at the French Open in both 2022 and 2023?",
-        "choices": ["Christian Ruud", "Viktor Durasovic", "Casper Ruud", "Nicolai Budkov Kjær"],
-        "answer": 2,
-        "fact": "He lost to Rafael Nadal in 2022 and to Novak Djokovic in 2023; his father Christian was also a tour player.",
+        "q": "In December 2026, Norway's women thrashed which team 7-0 in Oslo in a World Cup playoff second leg?",
+        "choices": ["Austria", "Wales", "Scotland", "Republic of Ireland"],
+        "answer": 1,
+        "fact": "Ada Hegerberg and Caroline Graham Hansen were among the scorers at Ullevaal. Norway had won the first leg 2-1 in Cardiff, and the 2027 Women's World Cup is in Brazil.",
         "difficulty": 2,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "In 2023, which player won the world chess title that Magnus Carlsen had chosen not to defend?",

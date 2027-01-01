@@ -1073,10 +1073,10 @@
         "asOf": "2026"
       },
       {
-        "q": "Since the automatic revaluation of 1 June 2026, what is France's gross hourly SMIC (minimum wage)?",
-        "choices": ["€11.88", "€12.02", "€12.31", "€12.65"],
+        "q": "Since its automatic revaluation on 1 December 2026, what is France's gross hourly SMIC (minimum wage) in mainland France?",
+        "choices": ["€12.02", "€12.31", "€12.51", "€12.85"],
         "answer": 2,
-        "fact": "The 2.41% rise lifted the monthly gross SMIC to about €1,867. It was triggered because prices had risen over 2% since the last increase, and the labour minister said it was not a discretionary 'coup de pouce'.",
+        "fact": "The 1.6% rise, brought forward from the usual 1 January date, lifted the monthly gross SMIC from about €1,867 to about €1,897 for a 35-hour week.",
         "difficulty": 3,
         "asOf": "2026"
       },

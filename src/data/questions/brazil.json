@@ -863,12 +863,12 @@
         "asOf": "2023"
       },
       {
-        "q": "Which 13-year-old Brazilian skateboarder won silver at the Tokyo Olympics in July 2021?",
-        "choices": ["Pâmela Rosa", "Rayssa Leal", "Letícia Bufoni", "Gabriela Mazetto"],
+        "q": "In October 2026, Brazil's Congress approved a constitutional amendment ending which common work schedule?",
+        "choices": ["The 5x2 schedule", "The 6x1 schedule", "The 4x3 schedule", "The 7x0 schedule"],
         "answer": 1,
-        "fact": "As a 7-year-old she went viral skating in a fairy costume; she later won bronze at Paris 2024.",
+        "fact": "The 6x1 pattern (six days on, one off) is being replaced by two rest days a week, with the legal weekly cap falling from 44 to 40 hours in stages without a pay cut.",
         "difficulty": 2,
-        "asOf": "2021"
+        "asOf": "2026"
       },
       {
         "q": "Who became the head of Brazil's first Ministry of Indigenous Peoples in January 2023?",

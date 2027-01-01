@@ -839,12 +839,12 @@
         "asOf": "2024"
       },
       {
-        "q": "Roughly how many tourist arrivals did Morocco record in 2024, a national record?",
-        "choices": ["About 17 million", "About 2 million", "About 6 million", "About 40 million"],
-        "answer": 0,
-        "fact": "Arrivals rose by about a fifth on 2023, helped by new air routes and Moroccans living abroad coming home to visit.",
+        "q": "Roughly how many tourist arrivals did Morocco record in 2025, a national record?",
+        "choices": ["About 14 million", "About 17 million", "About 20 million", "About 25 million"],
+        "answer": 2,
+        "fact": "Arrivals reached about 19.8 million, up roughly 14% on 2024's record, as Morocco prepared to host the Africa Cup of Nations and, later, the 2030 World Cup.",
         "difficulty": 2,
-        "asOf": "2024"
+        "asOf": "2025"
       },
       {
         "q": "Morocco topped its 2022 World Cup group after beating which European team 2-0?",
@@ -1073,12 +1073,12 @@
         "asOf": "2023"
       },
       {
-        "q": "The 'Awrach' programme launched in 2022 aimed to create how many temporary jobs over two years?",
-        "choices": ["50,000", "100,000", "250,000", "500,000"],
+        "q": "According to the HCP's national accounts published in June 2026, Morocco's real GDP grew by roughly how much in 2025?",
+        "choices": ["3.2%", "4.2%", "4.9%", "6.1%"],
         "answer": 2,
-        "fact": "Participants on public worksites were paid at least the minimum wage with social cover; about 100,000 people were placed in the first year.",
+        "fact": "Growth accelerated from 4.4% in 2024 as agricultural value added rebounded 8.2% after drought; investment rose 16.3%. The 2025 figure is provisional.",
         "difficulty": 3,
-        "asOf": "2022"
+        "asOf": "2026"
       },
       {
         "q": "In December 2023, Morocco's government ended a wave of teachers' strikes by agreeing a pay rise of how much a month?",

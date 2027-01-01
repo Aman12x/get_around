@@ -847,10 +847,10 @@
         "asOf": "2026"
       },
       {
-        "q": "In June 2022, Katya Echazarreta became the first Mexican-born woman in space aboard a rocket from which company?",
-        "choices": ["SpaceX", "Virgin Galactic", "Blue Origin", "Rocket Lab"],
+        "q": "Which club won the Liga MX Apertura 2026 title in December 2026, beating Chivas on penalties in the final?",
+        "choices": ["Tigres UANL", "Club América", "Cruz Azul", "Toluca"],
         "answer": 2,
-        "fact": "The electrical engineer flew on a suborbital New Shepard flight from West Texas.",
+        "fact": "The win, after a 3-3 aggregate draw, followed Cruz Azul's Clausura 2026 title in May and ended a 46-year wait for a back-to-back champion in Mexico's top flight.",
         "difficulty": 2,
         "asOf": "2026"
       },
@@ -871,10 +871,10 @@
         "asOf": "2026"
       },
       {
-        "q": "Which new Pemex oil refinery in Paraíso, Tabasco, was inaugurated in July 2022?",
-        "choices": ["Tula", "Olmeca (Dos Bocas)", "Salina Cruz", "Cadereyta"],
+        "q": "By what percentage did Mexico announce it would raise the general minimum wage for 2027?",
+        "choices": ["6.5%", "10.5%", "13%", "20%"],
         "answer": 1,
-        "fact": "Tabasco, where the refinery was built, is the home state of then-president Andrés Manuel López Obrador.",
+        "fact": "The rise lifts the general daily minimum wage from 315.04 to 348.12 pesos from 1 January 2027, alongside the first step of a planned cut in the standard workweek from 48 to 46 hours.",
         "difficulty": 3,
         "asOf": "2026"
       },
@@ -1073,12 +1073,12 @@
         "asOf": "2026"
       },
       {
-        "q": "INEGI registered roughly how many births in Mexico in 2023?",
-        "choices": ["0.9 million", "1.8 million", "2.7 million", "3.6 million"],
+        "q": "What did Mexico's general daily minimum wage rise to from 1 January 2027, after a 10.5% increase announced in December 2026?",
+        "choices": ["330.50 pesos", "348.12 pesos", "365.00 pesos", "315.04 pesos"],
         "answer": 1,
-        "fact": "The 1.82 million births were 3.7% fewer than in 2022; Chiapas had the highest birth rate of any state.",
+        "fact": "It rose from 315.04 pesos, while the northern border free zone rate rose 5%. Reuters described it as Mexico's ninth straight annual rise of at least 10%; the commission CONASAMI approved it unanimously.",
         "difficulty": 3,
-        "asOf": "2023"
+        "asOf": "2027"
       },
       {
         "q": "Pemex, the state oil company, carried financial debt of roughly how much in 2023, making it the world's most indebted oil company?",

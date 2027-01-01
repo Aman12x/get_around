@@ -799,12 +799,12 @@
         "asOf": "2025"
       },
       {
-        "q": "In November 2024, Australia's Parliament passed a law setting what minimum age for holding social media accounts?",
-        "choices": ["18", "13", "15", "16"],
-        "answer": 3,
-        "fact": "The law puts the onus on platforms, not parents or children, which face heavy fines if they fail to take reasonable steps.",
+        "q": "On 10 December 2025, Australia became the first country to enforce a ban on social media accounts for children under what age?",
+        "choices": ["14", "15", "16", "18"],
+        "answer": 2,
+        "fact": "Platforms such as TikTok, Instagram and YouTube face fines of up to A$49.5 million if they fail to take reasonable steps to keep under-16s off; other countries have said they may follow.",
         "difficulty": 2,
-        "asOf": "2024"
+        "asOf": "2026"
       },
       {
         "q": "Who became Premier of Victoria after the Liberal-National Coalition won the state election on 28 November 2026?",

@@ -1694,30 +1694,30 @@
         "asOf": "2020"
       },
       {
-        "q": "Egypt's official unemployment rate in 2023 was roughly what?",
+        "q": "According to CAPMAS, Egypt's unemployment rate in the third quarter of 2026 was roughly what?",
         "choices": [
-          "3%",
-          "15%",
-          "25%",
-          "7%"
+          "4%",
+          "6%",
+          "8%",
+          "10%"
         ],
-        "answer": 3,
-        "fact": "CAPMAS put it at 7.1% in the third quarter of 2023; the rate for women (about 17%) is far higher than for men, and many jobs are informal.",
+        "answer": 1,
+        "fact": "The rate edged up 0.2 points from 5.8% in Q2, which was a record low. Female unemployment, at about 14.9%, remains far higher than the male rate of about 3.6%.",
         "difficulty": 2,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
-        "q": "Roughly how many Egyptians were covered by state food ration cards in the early 2020s?",
+        "q": "In October 2026, the Central Bank of Egypt raised its key interest rates for the first time since March 2024, by how much?",
         "choices": [
-          "10 million",
-          "30 million",
-          "60 million",
-          "90 million"
+          "50 basis points",
+          "100 basis points",
+          "200 basis points",
+          "600 basis points"
         ],
-        "answer": 2,
-        "fact": "The 'tamween' cards give monthly allowances for staples such as cooking oil, sugar and rice; the government has moved to trim the rolls.",
+        "answer": 1,
+        "fact": "The surprise hike on 29 October took the overnight deposit rate to 20%. The bank called it pre-emptive, aimed at meeting its 7% (±2 points) inflation target.",
         "difficulty": 2,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "In October 2026, Egypt's prime minister announced a target to raise the public sector minimum monthly wage to what amount by fiscal year 2029/30?",

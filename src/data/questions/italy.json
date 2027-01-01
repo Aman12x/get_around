@@ -1590,17 +1590,17 @@
         "asOf": "2024"
       },
       {
-        "q": "What is the standard state retirement age in Italy, in force since 2019?",
+        "q": "From January 2027, by how much does Italy's standard old-age retirement age (previously 67) rise under the 2026 Budget Law?",
         "choices": [
-          "62",
-          "65",
-          "70",
-          "67"
+          "Three months",
+          "One month",
+          "One year",
+          "It stays frozen at 67"
         ],
-        "answer": 3,
-        "fact": "Italy spends about 16% of GDP on pensions, one of the highest shares in the OECD; the age is nominally indexed to life expectancy, though that link was frozen until 2026.",
+        "answer": 1,
+        "fact": "The automatic life-expectancy adjustment would have added three months; the budget law staged it as one month in 2027 and three in total from 2028, with exemptions for some arduous jobs.",
         "difficulty": 1,
-        "asOf": "2019"
+        "asOf": "2027"
       },
       {
         "q": "In October 2021 Italy became the first major European economy to require all workers to show what in order to enter their workplace?",

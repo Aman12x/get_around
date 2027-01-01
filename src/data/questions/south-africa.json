@@ -871,12 +871,12 @@
         "asOf": "2022"
       },
       {
-        "q": "In 2021, the city of Port Elizabeth was officially renamed what?",
-        "choices": ["Kariega", "Makhanda", "Gqeberha", "Komani"],
+        "q": "In December 2026, President Ramaphosa unveiled a UNESCO World Heritage plaque at which Pretoria landmark?",
+        "choices": ["Voortrekker Monument", "Freedom Park", "The Union Buildings", "Church Square"],
         "answer": 2,
-        "fact": "Gqeberha is the isiXhosa name for the Baakens River area; the city's airport was renamed too.",
+        "fact": "The Union Buildings are one of 14 components of the Mandela Legacy Sites, inscribed on the World Heritage List in July 2024 for their role in South Africa's liberation history.",
         "difficulty": 3,
-        "asOf": "2021"
+        "asOf": "2026"
       },
       {
         "q": "In 2023, which language became South Africa's 12th official language?",

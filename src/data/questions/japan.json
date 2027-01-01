@@ -993,12 +993,12 @@
         "asOf": "2025"
       },
       {
-        "q": "Japan's core consumer inflation averaged roughly what in 2023, the highest in about four decades after years near zero?",
-        "choices": ["1%", "3%", "8%", "12%"],
+        "q": "Japan's inflation-adjusted wages fell in 2025 for the fourth year running. Roughly by how much, according to the labour ministry?",
+        "choices": ["0.2%", "1.3%", "3.5%", "5.0%"],
         "answer": 1,
-        "fact": "Core prices (excluding fresh food) rose 3.1% in 2023, the fastest since 1982; real wages still fell for most of the year because pay lagged prices.",
+        "fact": "Nominal pay rose about 2.3% to roughly 356,000 yen a month, but consumer prices rose faster, and real wages fell in every month of 2025 despite the biggest spring pay deals in decades.",
         "difficulty": 2,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "In December 2024, which Japanese public body announced a four-day working week option for its staff from 2025, to help parents?",
@@ -1089,12 +1089,12 @@
         "asOf": "2024"
       },
       {
-        "q": "What popular scheme lets Japanese taxpayers redirect part of their taxes to a chosen municipality in return for gifts such as beef or crab?",
-        "choices": ["Go To Travel", "Furusato nozei", "My Number points", "Hometown NISA"],
+        "q": "Donations under Japan's 'hometown tax' (furusato nozei) scheme hit a record in fiscal 2024 of roughly how much?",
+        "choices": ["0.8 trillion yen", "1.3 trillion yen", "2.1 trillion yen", "3.4 trillion yen"],
         "answer": 1,
-        "fact": "'Hometown tax' donations passed 1 trillion yen in fiscal 2023 for the first time; big cities such as Tokyo's wards complain of losing tax revenue to rural towns.",
+        "fact": "About 1.27 trillion yen was donated, the fifth straight annual record, by around 10.8 million donors; the scheme first passed 1 trillion yen in fiscal 2023.",
         "difficulty": 3,
-        "asOf": "2023"
+        "asOf": "2025"
       },
       {
         "q": "What is the name of Japan's national ID card, which the government promoted with up to 20,000 yen in shopping points per person?",

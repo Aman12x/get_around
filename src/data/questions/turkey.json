@@ -921,12 +921,12 @@
         "asOf": "2026"
       },
       {
-        "q": "By the end of 2023, one US dollar bought roughly how many Turkish lira?",
-        "choices": ["3", "10", "100", "30"],
-        "answer": 3,
-        "fact": "The lira had traded at under 6 to the dollar in 2019; the slide made imported goods and foreign travel far costlier for Turks.",
+        "q": "Turkey's net monthly minimum wage for 2027 was set at roughly how many lira?",
+        "choices": ["30,000", "33,000", "36,500", "40,000"],
+        "answer": 2,
+        "fact": "The net wage of 36,521.10 lira, up about 30% from 28,075.50, took effect on 1 January 2027; the gross figure is 42,966 lira. The state also raised its monthly subsidy to employers to 2,270 lira.",
         "difficulty": 1,
-        "asOf": "2023"
+        "asOf": "2027"
       },
       {
         "q": "In the early 2020s Turkey hosted the world's largest refugee population, mostly people from which country?",

@@ -1025,12 +1025,12 @@
         "asOf": "2022"
       },
       {
-        "q": "In August 2023 the Bank of England raised its base interest rate to what level, the highest since 2008?",
-        "choices": ["2.25%", "3.5%", "7%", "5.25%"],
-        "answer": 3,
-        "fact": "It was the 14th consecutive rise since December 2021, when the rate stood at just 0.1%; the first cut did not come until August 2024.",
+        "q": "In November 2026 the Bank of England raised Bank Rate for the first time since August 2023, taking it from 3.75% to what level?",
+        "choices": ["4%", "3.85%", "4.25%", "4.5%"],
+        "answer": 0,
+        "fact": "It ended a long hold at 3.75%. In December 2026 the MPC voted 5-4 to keep Bank Rate at 4%, with four members wanting a further rise to 4.25%.",
         "difficulty": 2,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "From October 2022 the UK's Energy Price Guarantee limited a typical household's annual gas and electricity bill to about how much?",
