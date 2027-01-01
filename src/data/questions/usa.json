@@ -719,12 +719,12 @@
         "asOf": "2026"
       },
       {
-        "q": "Who became the first woman to serve as US Vice President, sworn in in January 2021?",
-        "choices": ["Kamala Harris", "Hillary Clinton", "Nancy Pelosi", "Elizabeth Warren"],
-        "answer": 0,
-        "fact": "Harris was also the first Black American and the first South Asian American to hold the office.",
+        "q": "Which Ohio State wide receiver won the 2026 Heisman Trophy in December?",
+        "choices": ["Carnell Tate", "Ryan Williams", "Jeremiah Smith", "Marvin Harrison Jr."],
+        "answer": 2,
+        "fact": "Smith was named on 96.35% of ballots, the highest share in Heisman history, beating finalists Devon Dampier, Gio Lopez and Darian Mensah. He led the FBS with 1,572 receiving yards.",
         "difficulty": 1,
-        "asOf": "2021"
+        "asOf": "2026"
       },
       {
         "q": "Who won the November 2024 US presidential election?",
@@ -1049,12 +1049,12 @@
         "asOf": "2024"
       },
       {
-        "q": "In March 2023, which lender's collapse was the largest US bank failure since 2008?",
-        "choices": ["Silicon Valley Bank", "Signature Bank", "Washington Mutual", "Wells Fargo"],
-        "answer": 0,
-        "fact": "First Republic Bank followed in May 2023, overtaking it as the second-largest failure in US history; regulators guaranteed all deposits at the failed banks.",
+        "q": "In February 2026, the US Supreme Court ruled that which 1977 emergency law does NOT give a president the power to impose tariffs?",
+        "choices": ["Trade Expansion Act", "Defense Production Act", "International Emergency Economic Powers Act", "Smoot-Hawley Tariff Act"],
+        "answer": 2,
+        "fact": "The 6-3 ruling in Learning Resources v. Trump left tariffs under other laws, such as Section 232 on steel, in place; the president then signed a separate 10% global tariff.",
         "difficulty": 2,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "Which 2020 California ballot measure let Uber and Lyft keep classifying drivers as independent contractors rather than employees?",

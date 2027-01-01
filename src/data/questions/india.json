@@ -1655,17 +1655,17 @@
         "asOf": "2025"
       },
       {
-        "q": "The Reserve Bank of India targets inflation of 4% with a tolerance band of how much either side?",
+        "q": "India's official food inflation rate for October 2026, on the new 2024-base consumer price index, was closest to what?",
         "choices": [
-          "2 points",
-          "1 point",
-          "3 points",
-          "4 points"
+          "2.5%",
+          "5.5%",
+          "8.9%",
+          "12.5%"
         ],
-        "answer": 0,
-        "fact": "The 2-6% band was set in 2016; inflation stayed above 6% for most of 2022, forcing the RBI to explain itself to the government.",
+        "answer": 2,
+        "fact": "Food prices rose faster in villages (9.09%) than in towns (8.68%). Food was the main driver pushing overall retail inflation above the RBI's 6% ceiling.",
         "difficulty": 2,
-        "asOf": "2022"
+        "asOf": "2026"
       },
       {
         "q": "India's economy grew by roughly what rate in the July-September 2026 quarter, according to official data released on 30 November 2026?",
@@ -1772,17 +1772,17 @@
         "asOf": "2023"
       },
       {
-        "q": "India's census, last held in 2011 and delayed from 2021, was scheduled in 2025 to be completed in which year?",
+        "q": "India's Census 2027, whose houselisting phase began on 1 April 2026, is the first in the country's history to be conducted in what way?",
         "choices": [
-          "2025",
-          "2027",
-          "2026",
-          "2031"
+          "Entirely by post",
+          "Digitally, using mobile-based data collection",
+          "Only in urban areas",
+          "By satellite imagery alone"
         ],
         "answer": 1,
-        "fact": "The reference date is 1 March 2027, and for the first time since 1931 the count will record every person's caste.",
+        "fact": "The census is in two phases: houselisting from April 2026, then population enumeration planned for February 2027, which will also record caste for the first time since 1931.",
         "difficulty": 3,
-        "asOf": "2025"
+        "asOf": "2026"
       },
       {
         "q": "In September 2025, India simplified GST to two main rates: 5% and what?",

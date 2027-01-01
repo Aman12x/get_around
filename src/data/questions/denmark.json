@@ -847,12 +847,12 @@
         "asOf": "2023"
       },
       {
-        "q": "In November 2022, which 19-year-old Dane beat Novak Djokovic to win the Paris Masters?",
-        "choices": ["Clara Tauson", "August Holmgren", "Holger Rune", "Elmer Møller"],
-        "answer": 2,
-        "fact": "It was Rune's first Masters 1000 title, and it carried him into the world's top ten.",
+        "q": "Under the 2027 Danish budget passed in December 2026, which group gets free bus, train and metro travel from 1 September 2027?",
+        "choices": ["Pensioners over 67", "Young people aged 17 to 21", "All university students", "Children under 12"],
+        "answer": 1,
+        "fact": "The plan widens to everyone under 22 from 2029. The budget rests on a deal between the government and the Red-Green Alliance and the Alternative, and passed 89 votes to 22.",
         "difficulty": 2,
-        "asOf": "2022"
+        "asOf": "2026"
       },
       {
         "q": "In October 2026, Denmark's government decided to end which type of farming, with a wind-down period running to August 2029?",
@@ -1017,12 +1017,12 @@
         "asOf": "2022"
       },
       {
-        "q": "Which circular Copenhagen Metro line, with 17 new stations, opened in September 2019?",
-        "choices": ["M1", "M2", "M3 Cityringen", "M4 Nordhavn"],
+        "q": "According to Statistics Denmark's first annual figures, Denmark's GDP grew by roughly what percentage in 2025, again boosted by its pharmaceutical sector?",
+        "choices": ["0.9%", "1.6%", "2.9%", "4.4%"],
         "answer": 2,
-        "fact": "The driverless loop links the main station with Frederiksberg, Nørrebro and Østerbro; the M4 branch to Nordhavn followed in 2020.",
+        "fact": "Nordea estimates that without pharma, gross value added would have grown only about 1.7%. The OECD says pharma's share of Danish GDP has risen to around 9%.",
         "difficulty": 2,
-        "asOf": "2019"
+        "asOf": "2026"
       },
       {
         "q": "In 2021, Denmark's parliament removed which word from its laws on disadvantaged housing areas?",

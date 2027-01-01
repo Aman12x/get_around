@@ -1001,12 +1001,12 @@
         "asOf": "2024"
       },
       {
-        "q": "Kenya's Finance Act 2023 doubled the VAT rate on petrol and diesel from 8% to what?",
-        "choices": ["10%", "12%", "16%", "20%"],
-        "answer": 2,
-        "fact": "The change brought fuel into line with the standard VAT rate and was a key driver of 2023 pump-price rises.",
+        "q": "In November 2026, Kenya's annual inflation rose to what rate, edging above the top of the government's 2.5%–7.5% target band?",
+        "choices": ["6.9%", "7.6%", "8.4%", "9.1%"],
+        "answer": 1,
+        "fact": "It was up from 7.3% in October and the fifth monthly rise in a row. The central bank held its rate at 8.75% on 9 December, calling the price pressures largely supply-driven.",
         "difficulty": 2,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "On Labour Day 2026, President Ruto announced a minimum wage rise for Kenya's agricultural workers of what size?",

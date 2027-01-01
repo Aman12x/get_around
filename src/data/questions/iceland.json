@@ -759,12 +759,12 @@
         "asOf": "2026"
       },
       {
-        "q": "Which Icelandic low-cost airline collapsed in March 2019, stranding thousands of passengers?",
-        "choices": ["Icelandair", "PLAY", "WOW air", "Air Iceland Connect"],
-        "answer": 2,
-        "fact": "WOW air's bright purple planes had offered cheap transatlantic fares with stopovers in Iceland.",
+        "q": "Which footballer, captain of Bayern Munich and Iceland's women's team, was named Iceland's Sportsperson of the Year for 2026 in December 2026?",
+        "choices": ["Sara Björk Gunnarsdóttir", "Glódís Perla Viggósdóttir", "Alfreð Finnbogason", "Dagný Brynjarsdóttir"],
+        "answer": 1,
+        "fact": "Chosen by Iceland's sports journalists, she polled 449 points, ahead of handball player Gísli Þorgeir Kristjánsson on 402.",
         "difficulty": 1,
-        "asOf": "2019"
+        "asOf": "2026"
       },
       {
         "q": "Who became Iceland's prime minister in December 2024, the youngest in the country's history?",
@@ -929,12 +929,12 @@
         "asOf": "2023"
       },
       {
-        "q": "In 2024, Iceland's population was roughly what?",
-        "choices": ["100,000", "390,000", "1.2 million", "3 million"],
-        "answer": 1,
-        "fact": "It is Europe's least densely populated country; the population passed 300,000 only in 2006 and has grown fast since, largely through immigration.",
+        "q": "On 1 January 2026, Iceland's population stood at roughly how many people, according to Statistics Iceland?",
+        "choices": ["364,000", "379,000", "394,000", "409,000"],
+        "answer": 2,
+        "fact": "The population grew by 4,880 (1.3%) in 2025. Foreign citizens made up 17.9% of residents. It is Europe's least densely populated country and passed 300,000 only in 2006.",
         "difficulty": 1,
-        "asOf": "2024"
+        "asOf": "2026"
       },
       {
         "q": "Which country is by far the largest source of immigrants living in Iceland?",

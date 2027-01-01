@@ -783,12 +783,12 @@
         "asOf": "2021"
       },
       {
-        "q": "In April 2023, Sultan Al Neyadi became the first Arab astronaut to do what?",
-        "choices": ["Walk on the Moon", "Perform a spacewalk", "Command the ISS", "Pilot a lunar lander"],
-        "answer": 1,
-        "fact": "His spacewalk lasted about seven hours, during a six-month stay on the International Space Station.",
+        "q": "Who won the season-ending Formula 1 Abu Dhabi Grand Prix at Yas Marina on 6 December 2026?",
+        "choices": ["Oscar Piastri", "Kimi Antonelli", "Max Verstappen", "Lando Norris"],
+        "answer": 2,
+        "fact": "Verstappen passed Oscar Piastri with two laps left after starting fourth on the grid. It was his sixth victory in Abu Dhabi. Piastri finished second and Kimi Antonelli third.",
         "difficulty": 2,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "In April 2024, the UAE recorded its heaviest rainfall since record-keeping began in which year?",

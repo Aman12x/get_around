@@ -945,12 +945,12 @@
         "asOf": "2024"
       },
       {
-        "q": "'Japa', a Yoruba word meaning to flee, became Nigerian slang in the 2020s for what?",
-        "choices": ["Dodging traffic", "Avoiding taxes", "Skipping work", "Emigrating abroad"],
-        "answer": 3,
-        "fact": "Doctors, nurses and tech workers led the wave; the UK, Canada and the US were the most popular destinations.",
+        "q": "Nigeria's statistics bureau reported that headline inflation in November 2026 eased to roughly what level?",
+        "choices": ["About 11%", "About 14%", "About 17%", "About 20%"],
+        "answer": 1,
+        "fact": "The NBS put November 2026 inflation at 13.92%, down from 14.06% in October. Food inflation fell to 17.94% year on year, though prices rose faster month on month.",
         "difficulty": 1,
-        "asOf": "2023"
+        "asOf": "2026"
       },
       {
         "q": "United Nations estimates in 2023 put Nigeria's population at roughly how many people?",

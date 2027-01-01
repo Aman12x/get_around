@@ -1694,17 +1694,17 @@
         "asOf": "2022"
       },
       {
-        "q": "In 2022, Greece recorded its lowest number of births in modern records, roughly how many?",
+        "q": "According to ELSTAT, Greece recorded roughly how many live births in 2025?",
         "choices": [
-          "46,000",
-          "106,000",
-          "136,000",
-          "76,000"
+          "76,000",
+          "71,000",
+          "66,000",
+          "58,000"
         ],
-        "answer": 3,
-        "fact": "Deaths that year numbered 140,801, nearly double the 76,541 births; births were down 10.3% on 2021, according to ELSTAT.",
+        "answer": 2,
+        "fact": "ELSTAT's provisional count of 65,594 was 4.2% below 2024's 68,467, and births fell in 12 of Greece's 13 regions. Deaths far outnumbered births, so population growth relied on net migration.",
         "difficulty": 2,
-        "asOf": "2022"
+        "asOf": "2026"
       },
       {
         "q": "In October 2022, Greece's electricity grid ran for several hours entirely on what, for the first time?",

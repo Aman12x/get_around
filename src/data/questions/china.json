@@ -1025,12 +1025,12 @@
         "asOf": "2026"
       },
       {
-        "q": "In spring 2022, which Chinese city of about 25 million people endured a roughly two-month citywide COVID lockdown?",
-        "choices": ["Beijing", "Guangzhou", "Chengdu", "Shanghai"],
-        "answer": 3,
-        "fact": "The lockdown ran from late March to 1 June 2022; residents struggled to buy food, and the city's economy shrank sharply in the second quarter.",
+        "q": "In March 2026, China set its annual economic growth target as what, the lowest goal in decades?",
+        "choices": ["4.5% to 5%", "Around 5%", "Around 6%", "3% to 4%"],
+        "answer": 0,
+        "fact": "Premier Li Qiang announced the range at the National People's Congress; it replaced the 'around 5%' goal used in earlier years and is the lowest target since 1991.",
         "difficulty": 2,
-        "asOf": "2022"
+        "asOf": "2026"
       },
       {
         "q": "In 2021, which Chinese ride-hailing app was pulled from app stores days after its New York listing, amid a data-security probe?",
